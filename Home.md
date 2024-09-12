@@ -1,0 +1,10 @@
+Welcome to the FindingThingsOut wiki!
+
+First item of business create artificial neuron. 
+
+This is a hardware issue. But modelling of neurons in software might be a start at hardware design requirements.
+
+Systems modelling.
+
+
+
