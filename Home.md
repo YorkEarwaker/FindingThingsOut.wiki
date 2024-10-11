@@ -8,4 +8,5 @@ Systems modelling.
 
 References
 * Biological neuron model, [WP](https://en.wikipedia.org/wiki/Biological_neuron_model)
+* Model of neural computation, (https://en.wikipedia.org/wiki/Models_of_neural_computation)
 
