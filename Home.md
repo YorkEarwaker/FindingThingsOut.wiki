@@ -12,5 +12,9 @@ Systems modelling.
 
 References
 * Biological neuron model, [WP](https://en.wikipedia.org/wiki/Biological_neuron_model)
+* Brain graph, 
+* Connectomme model, 
+* Interfaces, 
+* Modular specialisation, 
 * Models of neural computation, [WP](https://en.wikipedia.org/wiki/Models_of_neural_computation)
 
