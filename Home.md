@@ -6,5 +6,6 @@ This is a hardware issue. But modelling of neurons in software might be a start 
 
 Systems modelling.
 
-
+References
+* Biological neuron model, [WP](https://en.wikipedia.org/wiki/Biological_neuron_model)
 
