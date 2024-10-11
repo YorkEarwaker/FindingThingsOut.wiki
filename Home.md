@@ -5,6 +5,10 @@ First item of business create artificial neuron.
 This is a hardware issue. But modelling of neurons in software might be a start at hardware design requirements.
 
 Systems modelling.
+* Autonomic processing. - basic life, i/o
+* Reactive processing. - thinking fast, ituition, gut, fight or flight, lunch or crunch, 
+* Awareness. - thinking slow, reasoning, generalisation, 
+* Self Awareness. - 
 
 References
 * Biological neuron model, [WP](https://en.wikipedia.org/wiki/Biological_neuron_model)
