@@ -17,4 +17,5 @@ References
 * Interfaces, 
 * Modular specialisation, 
 * Models of neural computation, [WP](https://en.wikipedia.org/wiki/Models_of_neural_computation)
+* Symmetry, [WP](https://en.wikipedia.org/wiki/Symmetry)
 
