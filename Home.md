@@ -17,5 +17,8 @@ References
 * Interfaces, 
 * Modular specialisation, 
 * Models of neural computation, [WP](https://en.wikipedia.org/wiki/Models_of_neural_computation)
+
+Mathematics
+* Chiarlity, [WP](https://en.wikipedia.org/wiki/Chirality_(mathematics))
 * Symmetry, [WP](https://en.wikipedia.org/wiki/Symmetry)
 
