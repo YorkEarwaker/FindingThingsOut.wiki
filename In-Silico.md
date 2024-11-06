@@ -4,6 +4,7 @@ Data hierarchy
 Data analysis <todo: make table >
 
 |           | Ion Channels           |  Neurons                  |  Synapses           |  Circuits                   |
+| --------- | ---------------------- | ------------------------- | ------------------- | --------------------------- |
 | Data      | Ion channel            |  Patch-clamp recordings   |  Paired recordings  |  Neuron/glial staining      |
 |           | biophysical screening  |  Cell labeling & staining |  Neuron staining    |  Antibody staining          |
 |           |                        |                           |                     |  In situ hybridization      |
