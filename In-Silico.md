@@ -1,6 +1,6 @@
 Simulation
 
-Neuroinformatics, big data, comparison of experimental data with simulation data, 
+Neuroinformatics, big data, data mining, comparison of experimental data with simulation data, 
 
 Data hierarchy, Data analysis 
 
