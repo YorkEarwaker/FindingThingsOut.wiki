@@ -1,7 +1,6 @@
 Simulation
 
-Data hierarchy
-Data analysis <todo: make table >
+* Data hierarchy, Data analysis 
 
 |           | Ion Channels           |  Neurons                  |  Synapses           |  Circuits                   |
 | --------- | ---------------------- | ------------------------- | ------------------- | --------------------------- |
