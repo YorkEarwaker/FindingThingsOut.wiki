@@ -1,6 +1,8 @@
 Simulation
 
-* Data hierarchy, Data analysis 
+Neuroinformatics, big data, comparison of experimental data with simulation data, 
+
+Data hierarchy, Data analysis 
 
 |           | Ion Channels           |  Neurons                  |  Synapses           |  Circuits                   |
 | --------- | ---------------------- | ------------------------- | ------------------- | --------------------------- |
