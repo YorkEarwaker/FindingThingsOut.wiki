@@ -19,5 +19,4 @@ Data hierarchy, Data analysis
 http://www.nature.com/nrn/journal/v7/n2/abs/nrn1848.html
 
 Papers
-* Reconstruction and Simulation of Neocortical Microcircuitry, 8 October 2015, Markram et al., 2015, Cell 163, 456–492, 2015, Elsevier Inc.
-http://dx.doi.org/10.1016/j.cell.2015.09.029 [PDF](https://www.cell.com/cell/pdf/S0092-8674(15)01191-5.pdf)
+* Reconstruction and Simulation of Neocortical Microcircuitry, 8 October 2015, Markram et al., 2015, Cell 163, 456–492, 2015, Elsevier Inc. [DOI](http://dx.doi.org/10.1016/j.cell.2015.09.029), [PDF](https://www.cell.com/cell/pdf/S0092-8674(15)01191-5.pdf)
