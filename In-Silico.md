@@ -24,5 +24,7 @@ Neuronal information patch clamping
 * Morphological profile - three dimentional view of cell structure
 * Molecular profile - gene expression as for example protiens, gene map
 
+Neuro-M - neuron type db
+
 Papers
 * Reconstruction and Simulation of Neocortical Microcircuitry, 8 October 2015, Markram et al., 2015, Cell 163, 456–492, 2015, Elsevier Inc. [DOI](http://dx.doi.org/10.1016/j.cell.2015.09.029), [PDF](https://www.cell.com/cell/pdf/S0092-8674(15)01191-5.pdf)
