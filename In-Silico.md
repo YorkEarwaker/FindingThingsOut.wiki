@@ -39,7 +39,7 @@ Automated electrophysiology studies activation deactivation and inactivation kin
 
 The combination of different channels with different kinetics are the mechanism via which different neurons generate different membrane voltage profiles. 
 
-### Technology issues <todo: tidy up>
+### Data & technology issues <todo: tidy up>
 
 Indeed. The entire worlds data as one enormous federated distributed data lake. 
 
