@@ -24,10 +24,18 @@ Neuronal information patch clamping
 * Morphological profile - three dimentional view of cell structure
 * Molecular profile - gene expression as for example protiens, gene map
 
-Neuro-M - neuron morphology type db
+Neuron morphology
 * 55 morphological types M
 * 11 electrical tyes E
 * 207 electro morphological type EM
+
+Ion Channels
+* 438 ion channel related genens
+* 281 well established ion channels
+* 145 voltage gated ion channels
+
+Software
+* Neuro-M neuro morphology type db
 
 Papers
 * Reconstruction and Simulation of Neocortical Microcircuitry, 8 October 2015, Markram et al., 2015, Cell 163, 456–492, 2015, Elsevier Inc. [DOI](http://dx.doi.org/10.1016/j.cell.2015.09.029), [PDF](https://www.cell.com/cell/pdf/S0092-8674(15)01191-5.pdf)
