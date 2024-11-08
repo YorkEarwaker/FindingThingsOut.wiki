@@ -34,6 +34,11 @@ Ion Channels
 * 281 well established ion channels
 * 145 voltage gated ion channels
 
+Chemistry Ions
+* Ca Calcium
+* Na Sodium
+* K potasium
+
 Software
 * Neuro-M neuro morphology type db
 
