@@ -44,7 +44,7 @@ Software
 
 Tools
 * Guide to Pharmacology, [WS](https://www.guidetopharmacology.org/) - The International Union of Basic and Clinical Pharmacology (IUPHAR) / British Pharmacological Society (BPS) Guide to Pharmacology
-* Channelpedia (inactive? moved?) [WS](https://channelpedia.epfl.ch/) - knowledge-based framework centered on genetically expressed ion channel models
+* Channelpedia [WS](https://portal.bluebrain.epfl.ch/resources/data/ion-channels/) - knowledge-based framework centered on genetically expressed ion channel models
 
 Papers
 * Reconstruction and Simulation of Neocortical Microcircuitry, 8 October 2015, Markram et al., 2015, Cell 163, 456–492, 2015, Elsevier Inc. [DOI](http://dx.doi.org/10.1016/j.cell.2015.09.029), [PDF](https://www.cell.com/cell/pdf/S0092-8674(15)01191-5.pdf)
