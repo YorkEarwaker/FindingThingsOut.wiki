@@ -87,7 +87,7 @@ Health Level Seven International HL7
 
 AI machine learning solutions like Apache SINGA with a focus on health care applications.
 
-Scales of space and time and data.
+### Scales of space and time and data.
 
 Scientific study of scales of matter over time and the resultant big data issues, data pipelines, data mining, data analysis, data storage, global anthropic data lake, data governance. Specifically in this case in relation to the study of the brain/mind at different scales of space and time.
 
