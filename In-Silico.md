@@ -114,12 +114,12 @@ Neuronal information patch clamping
 * Morphological profile - three dimentional view of cell structure
 * Molecular profile - gene expression as for example protiens, gene map
 
-Neuron morphology
+Neuron morphology - Makram, etal 2015, rat study
 * 55 morphological types M
 * 11 electrical tyes E
 * 207 electro morphological type EM
 
-Ion Channels
+Ion Channels - Makram, etal 2015, rat study
 * 438 ion channel related genens
 * 281 well established ion channels
 * 145 voltage gated ion channels
@@ -138,6 +138,7 @@ Tools
 
 Anatomy
 * Type of Neuron, QBI [WS](https://qbi.uq.edu.au/brain/brain-anatomy/types-neurons)
+* Neuron Type, Primer, [PDF](https://www.cell.com/current-biology/pdf/S0960-9822(04)00440-3.pdf), 2004, Cell 
 
 MOOCs
 * Simulation Neuroscience, [WS](https://portal.bluebrain.epfl.ch/resources/online-learning/simulation-neuroscience/), Blue Brain Project, EPFL, 
