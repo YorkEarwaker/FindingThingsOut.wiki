@@ -135,6 +135,7 @@ Software
 Tools
 * Guide to Pharmacology, [WS](https://www.guidetopharmacology.org/) - The International Union of Basic and Clinical Pharmacology (IUPHAR) / British Pharmacological Society (BPS) Guide to Pharmacology
 * Channelpedia [WS](https://portal.bluebrain.epfl.ch/resources/data/ion-channels/) - knowledge-based framework centered on genetically expressed ion channel models
+* NeuroMorpho .org, [WS](https://neuromorpho.org/), 1000+ neuron types, centrally curated inventorys of digitally reconstructed neurons and glia 
 
 Anatomy
 * Type of Neuron, QBI [WS](https://qbi.uq.edu.au/brain/brain-anatomy/types-neurons)
