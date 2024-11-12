@@ -108,6 +108,10 @@ https://www.w3.org/2004/02/skos/
 
 The important thing is to limit the set of data to start with. To say ten or twenty terms. Work out from there.
 
+### Neuron classification
+
+Class, type. A class has many types.
+
 Neuronal information patch clamping
 * Infrared Differential Contrast Microscopy IR DIC
 * Electrical profile - voltage of cell under different input exitation
