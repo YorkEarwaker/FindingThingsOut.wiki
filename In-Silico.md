@@ -136,6 +136,9 @@ Tools
 * Guide to Pharmacology, [WS](https://www.guidetopharmacology.org/) - The International Union of Basic and Clinical Pharmacology (IUPHAR) / British Pharmacological Society (BPS) Guide to Pharmacology
 * Channelpedia [WS](https://portal.bluebrain.epfl.ch/resources/data/ion-channels/) - knowledge-based framework centered on genetically expressed ion channel models
 
+Anatomy
+* Type of Neuron, QBI [WS](https://qbi.uq.edu.au/brain/brain-anatomy/types-neurons)
+
 MOOCs
 * Simulation Neuroscience, [WS](https://portal.bluebrain.epfl.ch/resources/online-learning/simulation-neuroscience/), Blue Brain Project, EPFL, 
 
