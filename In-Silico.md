@@ -1,17 +1,19 @@
-Background
+# Background
 
-Numbers
+## Numbers
 * Human brain has circa ~86 billion neuron cells +- 8 billion. 
 * The human brain has circa ~360/860? billion glial cells +- 36/86? billion. 
 * <todo: the number of cells, and different types, in the central nervous system CNS, brain and spinal cord?>
 * <todo: the number of cells, and different types, in the periferal nervous system PNS, everything else; somatic nervous system SNS, autonomic nervous system ANS, >
 
-Structures - pathways/networks 
+## Structures - pathways/networks 
 * <todo: sensory nervous system, function, map, sight (electromagnitism, photon, magnetism? electron?), taste (molecular, electron?), touch (pressure), smell (molecular, electron?), hearing (gas, liquid, pressure waves, ), > 
 
-Simulation
+# Simulation
 
-Neuroinformatics, big data, data mining, comparison of experimental data with simulation data, 
+## Neuroinformatics
+
+Big data, data mining, comparison of experimental data with simulation data, 
 
 Data hierarchy, Data analysis 
 
@@ -119,7 +121,7 @@ https://www.w3.org/2004/02/skos/
 
 The important thing is to limit the set of data to start with. To say ten or twenty terms. Work out from there.
 
-### Neuron classification
+## Neuron classification
 
 Class, type. A class has many types.
 
