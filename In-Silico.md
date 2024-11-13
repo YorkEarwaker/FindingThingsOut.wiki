@@ -2,7 +2,7 @@
 
 ## Numbers
 * Human brain has circa ~86 billion neuron cells +- 8 billion. 
-* The human brain has circa ~360/860? billion glia cells +- 36/86? billion. 
+* The human CNS has circa ~360/860? billion glia cells +- 36/86? billion. 80%-90% of all cells in CNS.
 * Average spinal motor neuron, with meso aboration of dendritic tree, recieves 10,000 axonal contacts, 8,000 on dendrites, 2,000 on soma.
 * <todo: the number of cells, and different types, in the central nervous system CNS, brain and spinal cord?>
 * <todo: the number of cells, and different types, in the periferal nervous system PNS, everything else; somatic nervous system SNS, autonomic nervous system ANS, >
