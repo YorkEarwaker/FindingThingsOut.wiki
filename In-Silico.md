@@ -1,3 +1,14 @@
+Background
+
+Numbers
+* Human brain has circa ~86 billion neuron cells +- 8 billion. 
+* The human brain has circa ~360/860? billion glial cells +- 36/86? billion. 
+* <todo: the number of cells, and different types, in the central nervous system CNS, brain and spinal cord?>
+* <todo: the number of cells, and different types, in the periferal nervous system PNS, everything else; somatic nervous system SNS, autonomic nervous system ANS, >
+
+Structures - pathways/networks 
+* <todo: sensory nervous system, function, map, sight (electromagnitism, photon, magnetism? electron?), taste (molecular, electron?), touch (pressure), smell (molecular, electron?), hearing (gas, liquid, pressure waves, ), > 
+
 Simulation
 
 Neuroinformatics, big data, data mining, comparison of experimental data with simulation data, 
@@ -148,9 +159,10 @@ Tools
 * Channelpedia [WS](https://portal.bluebrain.epfl.ch/resources/data/ion-channels/) - knowledge-based framework centered on genetically expressed ion channel models
 * NeuroMorpho .org, [WS](https://neuromorpho.org/), 1000+ neuron types, centrally curated inventorys of digitally reconstructed neurons and glia 
 
-Anatomy
-* Type of Neuron, QBI [WS](https://qbi.uq.edu.au/brain/brain-anatomy/types-neurons)
+Anatomy - nervous system
+* Type of Neuron, [WS](https://qbi.uq.edu.au/brain/brain-anatomy/types-neurons), Queensland Brain Institute QBI, 
 * Neuron Type, Primer, [PDF](https://www.cell.com/current-biology/pdf/S0960-9822(04)00440-3.pdf), 2004, Cell 
+* Organisation of cell types, [WS](https://nba.uth.tmc.edu/neuroscience/m/s1/chapter08.html), University of Texas UoT, states 360 billion non-neural glial cells
 
 Classification, data dictionaries, taxonomies, ontologies, 
 * 
