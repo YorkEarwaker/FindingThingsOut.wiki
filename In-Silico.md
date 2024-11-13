@@ -114,16 +114,20 @@ Class, type. A class has many types.
 
 Classification is a multidiciplinary issue. Therefore there are many sets of overlapping topics and overloaded terms from different fields of study and specialisms. This is in large part also a scale of time and matter issue. This is also a state of the art issue and rapid technology advancement issue.
 
+This is also a species issue and tree of life issue. Non mamalian brain tissue. Mamalian brain tissue. Primate brain tissue. Human brain tissue. Which is in part a gene expression issue. 
+
+<todo: Find evidence for hypothesis. There is not a one to one correspondence between specific gene expressed and neuron specific feature. So mixture of genes and neuron features and interelation to other higher order structures and as they appear in the developmental pathway. >
+
 Neuronal information patch clamping
 * Infrared Differential Contrast Microscopy IR DIC
 * Electrical profile - voltage of cell under different input exitation
 * Morphological profile - three dimentional view of cell structure
-* Molecular profile - gene expression as for example protiens, gene map
-* Transcriptomics profile? - different from molecular profile? term overloading issue?
+* Molecular profile - gene expression as for example protiens, gene map, DNA?
+* Transcriptomics profile? - different from molecular profile? term overloading issue? RNA transcripts, 
 
 Neuron morphology - Makram, etal 2015, rat study
 * 55 morphological types M
-* 11 electrical tyes E
+* 11 electrical types E
 * 207 electro morphological type EM
 
 Ion Channels - Makram, etal 2015, rat study
@@ -134,7 +138,7 @@ Ion Channels - Makram, etal 2015, rat study
 Chemistry Ions
 * Ca Calcium
 * Na Sodium
-* K potasium
+* K Potasium
 
 Software
 * Neuro-M neuro morphology type db
