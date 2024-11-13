@@ -177,7 +177,7 @@ Anatomy - nervous system
 * Organisation of cell types, [WS](https://nba.uth.tmc.edu/neuroscience/m/s1/chapter08.html), University of Texas UoT, states 360 billion non-neural glial cells
 
 Classification, data dictionaries, taxonomies, ontologies, 
-* 
+* Cell Taxonomies [WS](https://portal.brain-map.org/cell-types/classes), Allan Brain Map, Allan Institue, 
 
 MOOCs
 * Simulation Neuroscience, [WS](https://portal.bluebrain.epfl.ch/resources/online-learning/simulation-neuroscience/), Blue Brain Project, EPFL, 
