@@ -112,11 +112,14 @@ The important thing is to limit the set of data to start with. To say ten or twe
 
 Class, type. A class has many types.
 
+Classification is a multidiciplinary issue. Therefore there are many sets of overlapping topics and overloaded terms from different fields of study and specialisms. This is in large part also a scale of time and matter issue. This is also a state of the art issue and rapid technology advancement issue.
+
 Neuronal information patch clamping
 * Infrared Differential Contrast Microscopy IR DIC
 * Electrical profile - voltage of cell under different input exitation
 * Morphological profile - three dimentional view of cell structure
 * Molecular profile - gene expression as for example protiens, gene map
+* Transcriptomics profile? - different from molecular profile? term overloading issue?
 
 Neuron morphology - Makram, etal 2015, rat study
 * 55 morphological types M
@@ -144,6 +147,9 @@ Tools
 Anatomy
 * Type of Neuron, QBI [WS](https://qbi.uq.edu.au/brain/brain-anatomy/types-neurons)
 * Neuron Type, Primer, [PDF](https://www.cell.com/current-biology/pdf/S0960-9822(04)00440-3.pdf), 2004, Cell 
+
+Classification, data dictionaries, taxonomies, ontologies, 
+* 
 
 MOOCs
 * Simulation Neuroscience, [WS](https://portal.bluebrain.epfl.ch/resources/online-learning/simulation-neuroscience/), Blue Brain Project, EPFL, 
