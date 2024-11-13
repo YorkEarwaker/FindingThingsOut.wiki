@@ -133,9 +133,16 @@ This is also a species issue and tree of life issue. Non mamalian brain tissue. 
 
 Neuronal information patch clamping
 * Infrared Differential Contrast Microscopy IR DIC
+* In vivo individual neuron function
+* In vivo cercuit neuron function 20? or less?
+* manual
+* now automated
+
+Nueron categorisation
 * Electrical profile - voltage of cell under different input exitation
 * Morphological profile - three dimentional view of cell structure
 * Molecular profile - gene expression as for example protiens, gene map, DNA?
+* Molecular profile - neuro transmitter, 
 * Transcriptomics profile? - different from molecular profile? term overloading issue? RNA transcripts, 
 
 Neuron morphology - Makram, etal 2015, rat study
