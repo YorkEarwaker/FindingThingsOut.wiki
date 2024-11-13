@@ -178,6 +178,10 @@ Anatomy - nervous system
 
 Classification, data dictionaries, taxonomies, ontologies, 
 * Cell Taxonomies [WS](https://portal.brain-map.org/cell-types/classes), Allan Brain Map, Allan Institue, 
+* Cell Anotation Schema CAS [GH](https://github.com/cellannotation/cell-annotation-schema) BICAN, Human Cell Atlas, data & metadata cell taxonomies, 
+* SC FAIR org, [WS](https://sc-fair.org/),  Single-cell genomics
+* Cell Ontology CL, [GH](https://cell-ontology.github.io/), [WS](https://obofoundry.org/ontology/cl), OBOFoundry, 
+* ...
 
 MOOCs
 * Simulation Neuroscience, [WS](https://portal.bluebrain.epfl.ch/resources/online-learning/simulation-neuroscience/), Blue Brain Project, EPFL, 
