@@ -172,11 +172,11 @@ Ion Channels - Makram, etal 2015, rat study
 
 Ion Channel Chemistry 
 * Ca Calcium, cation channel, Ca++
-* Cl Chloride, anion channel, Cl-, also HCO3-, I-, SCN-, NO3-, 
+* Cl Chloride, anion channel, Cl-, also HCO3-, I-, SCN-, NO3-, Br-, H+
 * Na Sodium, cation channel, Na+
 * K Potasium, cation channel, K+
 *  Phosphate, 
-* Proton, 
+* Proton, H+
 
 # References
 
