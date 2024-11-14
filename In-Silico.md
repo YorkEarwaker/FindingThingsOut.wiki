@@ -12,6 +12,16 @@
 * isocortex/neocortex/homogenetic cortex, attention, momory, language, thought, telencephalon, most recently eveolved parts of brain, six layers, ~90% cerebral cortex, <todo: layers II-VI>
 * allocortex/paleocortex/heterogenetic cortex, sensory processing, emotion regulation, memory consolidation, archipallium, older parts of brain, 3 or 4 layers, ~10% cerebral cortex, <todo: layers I-IV>
 
+| No Layer | Name('s) of layer |
+| -------- | ----------------- |
+| 3        |
+| 6 (+ LD) | 
+| 6 (- LD) |
+| 6 (+ GL) | 
+
+Ref [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC5632821/table/T1/)
+* 
+
 # Simulation
 
 ## Neuroinformatics
