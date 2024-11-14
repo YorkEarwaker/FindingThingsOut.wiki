@@ -44,7 +44,7 @@ Data hierarchy, Data analysis
 |           | Combinations           |  Protein localization     |  Synaptic dynamics  |  Positioning                |
 |           | Conductance            |  Genes expressed          |  Modulation         |  Clustering                 |
 
-http://www.nature.com/nrn/journal/v7/n2/abs/nrn1848.html
+Ref [WS](http://www.nature.com/nrn/journal/v7/n2/abs/nrn1848.html)
 
 ### Ion Channels, Nueron morphology, ...
 
@@ -177,6 +177,12 @@ Chemistry Ions
 
 # References
 
+Papers
+* Reconstruction and Simulation of Neocortical Microcircuitry, 8 October 2015, Markram et al., 2015, Cell 163, 456–492, 2015, Elsevier Inc. [DOI](http://dx.doi.org/10.1016/j.cell.2015.09.029), [PDF](https://www.cell.com/cell/pdf/S0092-8674(15)01191-5.pdf)
+
+MOOCs
+* Simulation Neuroscience, [WS](https://portal.bluebrain.epfl.ch/resources/online-learning/simulation-neuroscience/), Blue Brain Project, EPFL, 
+
 Software
 * Neuro-M neuro morphology type db
 
@@ -186,6 +192,7 @@ Tools
 * NeuroMorpho .org, [WS](https://neuromorpho.org/), 1000+ neuron types, centrally curated inventorys of digitally reconstructed neurons and glia 
 
 Anatomy - nervous system
+* Anotomical terminology, [WP](https://en.wikipedia.org/wiki/Anatomical_terminology)
 * Type of Neuron, [WS](https://qbi.uq.edu.au/brain/brain-anatomy/types-neurons), Queensland Brain Institute QBI, 
 * Neuron Type, Primer, [PDF](https://www.cell.com/current-biology/pdf/S0960-9822(04)00440-3.pdf), 2004, Cell 
 * Organisation of cell types, [WS](https://nba.uth.tmc.edu/neuroscience/m/s1/chapter08.html), University of Texas UoT, states 360 billion non-neural glial cells
@@ -197,11 +204,6 @@ Classification, data dictionaries, taxonomies, ontologies,
 * Cell Ontology CL, [GH](https://cell-ontology.github.io/), [WS](https://obofoundry.org/ontology/cl), OBOFoundry, 
 * ...
 
-MOOCs
-* Simulation Neuroscience, [WS](https://portal.bluebrain.epfl.ch/resources/online-learning/simulation-neuroscience/), Blue Brain Project, EPFL, 
-
-Papers
-* Reconstruction and Simulation of Neocortical Microcircuitry, 8 October 2015, Markram et al., 2015, Cell 163, 456–492, 2015, Elsevier Inc. [DOI](http://dx.doi.org/10.1016/j.cell.2015.09.029), [PDF](https://www.cell.com/cell/pdf/S0092-8674(15)01191-5.pdf)
-
-Terms
+Brain regions
+* Association cortex, [WP](https://en.wikipedia.org/wiki/Association_cortex)
 * Perirhinal cortex, [WP](https://en.wikipedia.org/wiki/Perirhinal_cortex)
