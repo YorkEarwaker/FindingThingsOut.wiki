@@ -53,7 +53,7 @@ Ion channels are transmembrane protiens
 Calcium flows from outside to indice
 Some ion channels are calcuim gated
 
-Voltage gated sodium channels are responsible for depolarization of cells durring a spike.
+Voltage gated sodium channels are responsible for depolarization of cells durring a spike. The voltage gradiant over the plasma memebrane determine voltage gated ion channels opening or closomg. The lignads binding to the channel is what determines a ligand gated ion channels opening or closing. 
 
 ### Hyperpolirization 
 voltage gated potassium channels Kv opening start hyperpolirization
