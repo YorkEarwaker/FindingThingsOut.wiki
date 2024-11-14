@@ -197,7 +197,7 @@ Anatomy - nervous system
 * Type of Neuron, [WS](https://qbi.uq.edu.au/brain/brain-anatomy/types-neurons), Queensland Brain Institute QBI, 
 * Neuron Type, Primer, [PDF](https://www.cell.com/current-biology/pdf/S0960-9822(04)00440-3.pdf), 2004, Cell 
 * Organisation of cell types, [WS](https://nba.uth.tmc.edu/neuroscience/m/s1/chapter08.html), University of Texas UoT, states 360 billion non-neural glial cells
-* Inhibitory neurons, [WS](https://www.brainfacts.org/brain-anatomy-and-function/cells-and-circuits/2021/how-inhibitory-neurons-shape-the-brains-code-100621), BrainFacts org, only 10-20% of brains neurons are inhibitory
+* Inhibitory neurons, [WS](https://www.brainfacts.org/brain-anatomy-and-function/cells-and-circuits/2021/how-inhibitory-neurons-shape-the-brains-code-100621), BrainFacts org, only 10-20% of brains neurons are inhibitory, GABA, endocannabinoids,
 
 Classification, data dictionaries, taxonomies, ontologies, 
 * Cell Taxonomies [WS](https://portal.brain-map.org/cell-types/classes), Allan Brain Map, Allan Institue, 
