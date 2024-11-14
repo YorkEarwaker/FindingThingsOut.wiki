@@ -218,4 +218,7 @@ Ion Channels
 * Chloride channel, [WP](https://en.wikipedia.org/wiki/Chloride_channel)
 * Gated, ligand gated, WP
 * Gated, voltage gated, [WP](https://en.wikipedia.org/wiki/Voltage-gated_ion_channel)
+* Gating, 
 * Ion Channel, [WP](https://en.wikipedia.org/wiki/Ion_channel)
+* Electrochemical gradient, 
+* Electrophysiology, 
