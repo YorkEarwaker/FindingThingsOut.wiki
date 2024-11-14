@@ -172,6 +172,7 @@ Ion Channels - Makram, etal 2015, rat study
 
 Chemistry Ions
 * Ca Calcium
+* Cl Chloride
 * Na Sodium
 * K Potasium
 
