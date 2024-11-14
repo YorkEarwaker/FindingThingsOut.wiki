@@ -176,8 +176,9 @@ Ion Channel Chemistry
 * Cl Chloride, anion channel, Cl-, also HCO3-, I-, SCN-, NO3-, Br-, H+
 * Na Sodium, cation channel, Na+
 * K Potasium, cation channel, K+
-*  Phosphate, 
-* Proton, H+
+*  Phosphate, phosphorylation, 
+* H Proton, H+ hydrogen ion, 
+* pH 
 
 # References
 
