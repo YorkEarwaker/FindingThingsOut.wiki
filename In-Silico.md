@@ -211,3 +211,8 @@ Classification, data dictionaries, taxonomies, ontologies,
 Brain regions
 * Association cortex, [WP](https://en.wikipedia.org/wiki/Association_cortex)
 * Perirhinal cortex, [WP](https://en.wikipedia.org/wiki/Perirhinal_cortex)
+
+Ion Channels
+* Chloride channel, [WP](https://en.wikipedia.org/wiki/Chloride_channel)
+* Gated, ligand gated, WP
+* Gated, voltage gated, [WP](https://en.wikipedia.org/wiki/Voltage-gated_ion_channel)
