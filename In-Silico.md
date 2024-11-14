@@ -11,11 +11,12 @@
 * <todo: sensory nervous system, function, map, sight (electromagnitism, photon, magnetism? electron?), taste (molecular, electron?), touch (pressure), smell (molecular, electron?), hearing (gas, liquid, pressure waves, ), > 
 * isocortex/neocortex/homogenetic cortex, attention, momory, language, thought, telencephalon, most recently eveolved parts of brain, six layers, ~90% cerebral cortex, <todo: layers II-VI>
 * allocortex/paleocortex/heterogenetic cortex, sensory processing, emotion regulation, memory consolidation, archipallium, older parts of brain, 3 or 4 layers, ~10% cerebral cortex, <todo: layers I-IV>
+* connectome <todo: description>
 
 | No Layer      | Name('s) of layer         | Structures in layer |
 | ------------- | -----------------         | ------------------- |
 | 3             | Allocortex (archiocortex) | Olifactory Dentrate Gyrus, Hippocampus, Subculum, | 
-| 6 (+LD)       | Periallocortex            | |
+| 6 (+LD)       | Periallocortex            | Presubiculum, Parasubiculum, Entorhinal cortex, |
 | 6 (-LD)       | Proisocortex              | perirhinal cortex, |
 | 6 (+GL & -LD) | Isocortex (neocortex)     | association cortex, |
 
@@ -201,3 +202,6 @@ MOOCs
 
 Papers
 * Reconstruction and Simulation of Neocortical Microcircuitry, 8 October 2015, Markram et al., 2015, Cell 163, 456–492, 2015, Elsevier Inc. [DOI](http://dx.doi.org/10.1016/j.cell.2015.09.029), [PDF](https://www.cell.com/cell/pdf/S0092-8674(15)01191-5.pdf)
+
+Terms
+* Perirhinal cortex, [WP](https://en.wikipedia.org/wiki/Perirhinal_cortex)
