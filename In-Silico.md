@@ -4,6 +4,7 @@
 * Human brain has circa ~86 billion neuron cells +- 8 billion. 
 * The human CNS has circa ~360/860? billion glia cells +- 36/86? billion. 80%-90%? of all cells in CNS. <todo: confirm actual numbers>
 * Average spinal motor neuron, with meso aboration of dendritic tree, recieves 10,000 axonal contacts, 8,000 on dendrites, 2,000 on soma.
+* Ion channel transmembrane pore rate of ion transport are 10^6 ions per second or greater.
 * <todo: the number of cells, and different types, in the central nervous system CNS, brain and spinal cord?>
 * <todo: the number of cells, and different types, in the periferal nervous system PNS, everything else; somatic nervous system SNS, autonomic nervous system ANS, >
 
@@ -216,3 +217,4 @@ Ion Channels
 * Chloride channel, [WP](https://en.wikipedia.org/wiki/Chloride_channel)
 * Gated, ligand gated, WP
 * Gated, voltage gated, [WP](https://en.wikipedia.org/wiki/Voltage-gated_ion_channel)
+* Ion Channel, [WP](https://en.wikipedia.org/wiki/Ion_channel)
