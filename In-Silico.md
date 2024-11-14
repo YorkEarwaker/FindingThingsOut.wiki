@@ -170,11 +170,13 @@ Ion Channels - Makram, etal 2015, rat study
 * 281 well established ion channels
 * 145 voltage gated ion channels
 
-Chemistry Ions
-* Ca Calcium
-* Cl Chloride
-* Na Sodium
-* K Potasium
+Ion Channel Chemistry 
+* Ca Calcium, cation channel, Ca++
+* Cl Chloride, anion channel, Cl-, also HCO3-, I-, SCN-, NO3-, 
+* Na Sodium, cation channel, Na+
+* K Potasium, cation channel, K+
+*  Phosphate, 
+* Proton, 
 
 # References
 
