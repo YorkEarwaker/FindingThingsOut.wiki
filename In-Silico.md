@@ -13,12 +13,12 @@
 * allocortex/paleocortex/heterogenetic cortex, sensory processing, emotion regulation, memory consolidation, archipallium, older parts of brain, 3 or 4 layers, ~10% cerebral cortex, <todo: layers I-IV>
 * connectome <todo: description>
 
-| No Layer      | Name('s) of layer         | Structures in layer |
-| ------------- | -----------------         | ------------------- |
-| 3             | Allocortex (archiocortex) | Olifactory Dentrate Gyrus, Hippocampus, Subculum, | 
-| 6 (+LD)       | Periallocortex            | Presubiculum, Parasubiculum, Entorhinal cortex, |
-| 6 (-LD)       | Proisocortex              | perirhinal cortex, |
-| 6 (+GL & -LD) | Isocortex (neocortex)     | association cortex, |
+| No. of layers      | Name('s) of layer group   | Structures in layer |
+| ------------------ | -----------------         | ------------------- |
+| 3                  | Allocortex (archiocortex) | Olifactory Dentrate Gyrus, Hippocampus, Subculum, | 
+| 6 (+LD)            | Periallocortex            | Presubiculum, Parasubiculum, Entorhinal cortex, |
+| 6 (-LD)            | Proisocortex              | perirhinal cortex, |
+| 6 (+GL & -LD)      | Isocortex (neocortex)     | association cortex, |
 
 Ref [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC5632821/table/T1/)
 * LD, lamina dissecans
@@ -196,6 +196,7 @@ Anatomy - nervous system
 * Type of Neuron, [WS](https://qbi.uq.edu.au/brain/brain-anatomy/types-neurons), Queensland Brain Institute QBI, 
 * Neuron Type, Primer, [PDF](https://www.cell.com/current-biology/pdf/S0960-9822(04)00440-3.pdf), 2004, Cell 
 * Organisation of cell types, [WS](https://nba.uth.tmc.edu/neuroscience/m/s1/chapter08.html), University of Texas UoT, states 360 billion non-neural glial cells
+* Inhibitory neurons, [WS](https://www.brainfacts.org/brain-anatomy-and-function/cells-and-circuits/2021/how-inhibitory-neurons-shape-the-brains-code-100621), BrainFacts org, 
 
 Classification, data dictionaries, taxonomies, ontologies, 
 * Cell Taxonomies [WS](https://portal.brain-map.org/cell-types/classes), Allan Brain Map, Allan Institue, 
