@@ -34,11 +34,11 @@ Ref [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC5632821/table/T1/)
 * hearing (gas, liquid, pressure waves, volume, ), 
 * magnetoperception (electromagnitism, magnetism, electron, earths magnetic field, magnetosenstive neurons in the brain, cortex function cortical potentials, motor function motor potentials, neural occilations alpah & beta bands, )
 
-| 1 |  | 2 |  | 3 |  | 4 |  | 5 |  | 6 |  | 7 |  | 8 |  | 9 |  | 10 |  | 11 | 
-| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| 1 |  | 2 |  | 3 |  | 4 |  | 5 |  | 6 |  | 7 |  | 8 |  | 9 |  | 10 |  | 11 |  | 12 |  
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 |  |  |  |  |  |  |  | 
 |  |  |  |  |  |  |  | 
-| Mechanical Stimuli | > | Skin | > | Tactile corpusle | > | Nerve | > | Spinal DR Ganglion | > | Spinal Chord | > | Principle Sensory Nucleus | > | 
+| Mechanical Stimuli | > | Skin | > | Tactile corpusle | > | Nerve | > | Spinal DR Ganglion | > | Spinal Chord | > | Principle Sensory Nucleus | > | Thalamus Ventral Posterior Nucleus | > | Postcentral Gyrus Region one | > | BA3b | > | BA2 | > | BA7b |
 |  |  |  |  |  |  |  | 
 |  |  |  |  |  |  |  |  
 |  |  |  |  |  |  |  | 
