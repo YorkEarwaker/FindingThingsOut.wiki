@@ -38,7 +38,7 @@ Ref [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC5632821/table/T1/)
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Merkel Nerve Ending | >I. |  |  |  |  |  |  |  |  |  | .I> | Dorsal Trigeminal Tract |  |  |  |  | .I> | BA1 |  |  |  |  |  |
-| Mechanical Stimuli (vibration or touch) | > | Skin | >I> | Tactile Corpusles | > | Nerve | > | Spinal Dorsal Root Ganglion | > | Spinal Chord | >I> | Principle Sensory Nucleus | >I> | Thalamus (Ventral Posterior Nucleus) | >I>I> | Postcentral Gyrus (Region S1)| > | BA3b | >|> | BA2 | .I> | BA7b |
+| Mechanical Stimuli (vibration or touch) | > | Skin | >I> | Tactile Corpusles | > | Nerve | > | Spinal Dorsal Root Ganglion | > | Spinal Chord | >I> | Principle Sensory Nucleus | >I> | Thalamus (Ventral Posterior Nucleus) | >I>I> | Postcentral Gyrus (Region S1)| > | BA3b | >I> | BA2 | .I> | BA7b |
 |  |  | Pacinian Corpusle | >I. |  |  |  |  |  |  |  | .I> | Fraciculus Gracilis | ->- | Medula Oblongata (Gracile Nucleus) | <I.I> | Reticular Formation |  |  |  | Area S2 | >I> | Perenial Ventrical Area | >I> | BA5 |
 |  |  | Ruffinni Corpusle | >I. |  |  |  |  |  |  |  | .I> | Fraciculus Cuteatus | >I> | Medula Oblongata (Cuneate Nuleus) | <I.I> | Gustatory Area |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | .I> | Dorsal Cochlear Nucleus (via Spinal Grey Matter) |  |  |  |  |  |  |  |  |  |  |  |
