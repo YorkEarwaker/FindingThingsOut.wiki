@@ -38,10 +38,10 @@ Ref [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC5632821/table/T1/)
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Merkel Nerve Ending | >I |  |  |  |  |  |  |  |  |  | I> | Dorsal Trigeminal Tract |  |  |  |  |  |  |  |  |  |  |  |
-| Mechanical Stimuli (vibration or touch) | > | Skin | >I | Tactile Corpusles | > | Nerve | > | Spinal Dorsal Root Ganglion | > | Spinal Chord | I> | Principle Sensory Nucleus | I> | Thalamus (Ventral Posterior Nucleus) | >I I> | Postcentral Gyrus (Region S1)| > | BA3b | > | BA2 | > | BA7b |
-|  |  | Pacinian Corpusle | >I |  |  |  |  |  |  |  | I> | Fraciculus Gracilis | > | Medula Oblongata (Gracile Nucleus) | <I I> | Reticular Formation |  |  |  |  |  |  |  |  |  |
-|  |  | Ruffinni Corpusle | >I |  |  |  |  |  |  |  | I> | Fraciculus Cuteatus | I> | Medula Oblongata (Cuneate Nuleus) | <I I> | Gustatory Area |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  | I> | Dorsal Cochlear Nucleus (via Spinal Grey Matter) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Mechanical Stimuli (vibration or touch) | > | Skin | >I | Tactile Corpusles | > | Nerve | > | Spinal Dorsal Root Ganglion | > | Spinal Chord | I> | Principle Sensory Nucleus | I> | Thalamus (Ventral Posterior Nucleus) | >I.I> | Postcentral Gyrus (Region S1)| > | BA3b | > | BA2 | > | BA7b |
+|  |  | Pacinian Corpusle | >I |  |  |  |  |  |  |  | I> | Fraciculus Gracilis | > | Medula Oblongata (Gracile Nucleus) | <I.I> | Reticular Formation |  |  | Area S2 | I> |  |  |  |  |  |
+|  |  | Ruffinni Corpusle | >I |  |  |  |  |  |  |  | I> | Fraciculus Cuteatus | I> | Medula Oblongata (Cuneate Nuleus) | <I.I> | Gustatory Area |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  | I> | Dorsal Cochlear Nucleus (via Spinal Grey Matter) |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 Ref [WP](https://commons.wikimedia.org/wiki/File:Comprehensive_List_of_Relevant_Pathways_for_the_Somatosensory_System.png)
