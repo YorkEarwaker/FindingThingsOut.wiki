@@ -44,7 +44,7 @@ Ref [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC5632821/table/T1/)
 |  |  |  |  |  |  |  |  |  |  |  |  |  | .I> | Dorsal Cochlear Nucleus (via Spinal Grey Matter) |  |  |  |  |  |  | .I> | Amygdala | ->- | Hippocampus |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | .I> | Hippocampus |  |  |
 
-Ref [WP](https://commons.wikimedia.org/wiki/File:Comprehensive_List_of_Relevant_Pathways_for_the_Somatosensory_System.png)
+Comprehensive List of Relevant Pathways for the Somatosensory System, Ref [WP](https://commons.wikimedia.org/wiki/File:Comprehensive_List_of_Relevant_Pathways_for_the_Somatosensory_System.png)
 
 # Simulation
 
