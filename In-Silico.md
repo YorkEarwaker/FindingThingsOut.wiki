@@ -36,13 +36,13 @@ Ref [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC5632821/table/T1/)
 
 | 1 |  | 2 |  | 3 |  | 4 |  | 5 |  | 6 |  | 7 |  | 8 |  | 9 |  | 10 |  | 11 |  | 12 |   | 13 |  
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | .I> | BA1 |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | .I> | BA1  |  |  |
 |  |  | Merkel Nerve Ending | >I. |  |  |  |  |  |  |  |  |  | .I> | Dorsal Trigeminal Tract |  |  |  |  | .I> | BA1 | .I> | BA3b |  |  |
 | Mechanical Stimuli (vibration or touch) | > | Skin | >I> | Tactile Corpusles | > | Nerve | > | Spinal Dorsal Root Ganglion | > | Spinal Chord | >I> | Principle Sensory Nucleus | >I> | Thalamus (Ventral Posterior Nucleus) | >I>I> | Postcentral Gyrus (Region S1)| > | BA3b | >I> | BA2 | .I> | BA7b |
 |  |  | Pacinian Corpusle | >I. |  |  |  |  |  |  |  | .I> | Fraciculus Gracilis | ->- | Medula Oblongata (Gracile Nucleus) | <I.I> | Reticular Formation |  |  | .I> | Area S2 | >I> | Perenial Ventrical Area | >I> | BA5 |
 |  |  | Ruffinni Corpusle | >I. |  |  |  |  |  |  |  | .I> | Fraciculus Cuteatus | >I> | Medula Oblongata (Cuneate Nuleus) | <I.I> | Gustatory Area |  |  |  |  | .I> | Insular Cortext | .I> | Premotor Cortex |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | .I> | Dorsal Cochlear Nucleus (via Spinal Grey Matter) |  |  |  |  |  |  | .I> | Amygdala | ->- | Hippocampus |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | .I> | Hippocampus |  |  |
 
 Ref [WP](https://commons.wikimedia.org/wiki/File:Comprehensive_List_of_Relevant_Pathways_for_the_Somatosensory_System.png)
 
