@@ -34,7 +34,7 @@ Ref [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC5632821/table/T1/)
 * hearing (gas, liquid, pressure waves, volume, ), 
 * magnetoperception (electromagnitism, magnetism, electron, earths magnetic field, magnetosenstive neurons in the brain, cortex function cortical potentials, motor function motor potentials, neural occilations alpah & beta bands, )
 
-
+|  |  |  |  |  |  |  | 
 | - | - | - | - | - | - | - | 
 |  |  |  |  |  |  |  | 
 |  |  |  |  |  |  |  | 
