@@ -39,8 +39,8 @@ Ref [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC5632821/table/T1/)
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | Merkel Nerve Ending |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Mechanical Stimuli (vibration or touch) | > | Skin | > | Tactile Corpusles | > | Nerve | > | Spinal Dorsal Root Ganglion | > | Spinal Chord | > | Principle Sensory Nucleus | > | Thalamus (Ventral Posterior Nucleus) | > | Postcentral Gyrus (Region S1)| > | BA3b | > | BA2 | > | BA7b |
-|  |  | Pacinian Corpusle |  |  |  | Fraciculus Gracilis |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  | Ruffinni Corpusle |  |  |  | Fraciculus Cuteatus|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | Pacinian Corpusle |  |  |  |  |  |  |  |  | > | Fraciculus Gracilis | > | Medula Oblongata (Gracile Nucleus) |  |  |  |  |  |  |  |  |  |  |  |
+|  |  | Ruffinni Corpusle |  |  |  |  |  |  |  |  | > | Fraciculus Cuteatus |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
