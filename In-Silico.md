@@ -38,7 +38,7 @@ Ref [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC5632821/table/T1/)
 | - | - | - | - | - | - | - | 
 |  |  |  |  |  |  |  | 
 |  |  |  |  |  |  |  | 
-| Mechanical Stimuli > | Skin > | Tactile corpusle > | Nerve > | Spinal DR Ganglion > | Spinal Chord > | Principle Sensory Nucleus > | 
+| Mechanical Stimuli | > | Skin | > | Tactile corpusle | > | Nerve | > | Spinal DR Ganglion | > | Spinal Chord | > | Principle Sensory Nucleus | > | 
 |  |  |  |  |  |  |  | 
 |  |  |  |  |  |  |  |  
 |  |  |  |  |  |  |  | 
