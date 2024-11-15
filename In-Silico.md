@@ -8,26 +8,6 @@
 * <todo: the number of cells, and different types, in the central nervous system CNS, brain and spinal cord?>
 * <todo: the number of cells, and different types, in the periferal nervous system PNS, everything else; somatic nervous system SNS, autonomic nervous system ANS, >
 
-## Sensory Input - pathways/networks 
-* sensory nervous system, sensory modalities, sensory inputs, 
-* sight (electromagnitism, photon, ), taste (molecular, electron?), 
-* touch (somatosensory, mechanosensitive mechanical stress over a wide range of dynamic mechanical stimuli of pressure and distortion, stretch, shear, displacement, tension, vibration, ), 
-* nociception (somatosensory, noxios stimuli, pain, temperature, ), 
-* prorioception (somatosensory, balance, body position, ), 
-* smell (molecular, electron?), 
-* hearing (gas, liquid, pressure waves, volume, ), 
-* magnetoperception (electromagnitism, magnetism, electron, earths magnetic field, magnetosenstive neurons in the brain, cortex function cortical potentials, motor function motor potentials, neural occilations alpah & beta bands, )
-
-|  |
-|  |
-| Mechanical Stimuli > | Skin > | Tactile corpusle > | Nerve > | Spinal DR Ganglion > | Spinal Chord > | Principle Sensory Nucleus > | 
-|  |
-|  |
-|  |
-|  |
-
-Ref [WP](https://commons.wikimedia.org/wiki/File:Comprehensive_List_of_Relevant_Pathways_for_the_Somatosensory_System.png)
-
 ## Structure Layers - bands, groups
 * isocortex/neocortex/homogenetic cortex, attention, momory, language, thought, telencephalon, most recently eveolved parts of brain, six layers, ~90% cerebral cortex, <todo: layers II-VI>
 * allocortex/paleocortex/heterogenetic cortex, sensory processing, emotion regulation, memory consolidation, archipallium, older parts of brain, 3 or 4 layers, ~10% cerebral cortex, <todo: layers I-IV>
@@ -43,6 +23,26 @@ Ref [WP](https://commons.wikimedia.org/wiki/File:Comprehensive_List_of_Relevant_
 Ref [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC5632821/table/T1/)
 * LD, lamina dissecans
 * GL, granular layer
+
+## Sensory Input - pathways/networks 
+* sensory nervous system, sensory modalities, sensory inputs, 
+* sight (electromagnitism, photon, ), taste (molecular, electron?), 
+* touch (somatosensory, mechanosensitive mechanical stress over a wide range of dynamic mechanical stimuli of pressure and distortion, stretch, shear, displacement, tension, vibration, ), 
+* nociception (somatosensory, noxios stimuli, pain, temperature, ), 
+* prorioception (somatosensory, balance, body position, ), 
+* smell (molecular, electron?), 
+* hearing (gas, liquid, pressure waves, volume, ), 
+* magnetoperception (electromagnitism, magnetism, electron, earths magnetic field, magnetosenstive neurons in the brain, cortex function cortical potentials, motor function motor potentials, neural occilations alpah & beta bands, )
+
+|  |  |  |  |  |  |  | 
+|  |  |  |  |  |  |  | 
+| Mechanical Stimuli > | Skin > | Tactile corpusle > | Nerve > | Spinal DR Ganglion > | Spinal Chord > | Principle Sensory Nucleus > | 
+|  |  |  |  |  |  |  | 
+|  |  |  |  |  |  |  |  
+|  |  |  |  |  |  |  | 
+|  |  |  |  |  |  |  | 
+
+Ref [WP](https://commons.wikimedia.org/wiki/File:Comprehensive_List_of_Relevant_Pathways_for_the_Somatosensory_System.png)
 
 # Simulation
 
