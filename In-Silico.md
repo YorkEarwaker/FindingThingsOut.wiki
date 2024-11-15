@@ -9,7 +9,7 @@
 * <todo: the number of cells, and different types, in the periferal nervous system PNS, everything else; somatic nervous system SNS, autonomic nervous system ANS, >
 
 ## Structures - pathways/networks 
-* <todo: sensory nervous system, function, map, sight (electromagnitism, photon, magnetism? electron?), taste (molecular, electron?), touch (pressure), smell (molecular, electron?), hearing (gas, liquid, pressure waves, ), > 
+* <todo: sensory nervous system, function, map, sight (electromagnitism, photon, magnetism? electron?), taste (molecular, electron?), touch (mechanosensitive mechanical stress over a wide range of dynamic mechanical stimuli, stretch, pressure, shear, displacement, ), smell (molecular, electron?), hearing (gas, liquid, pressure waves, ), > 
 * isocortex/neocortex/homogenetic cortex, attention, momory, language, thought, telencephalon, most recently eveolved parts of brain, six layers, ~90% cerebral cortex, <todo: layers II-VI>
 * allocortex/paleocortex/heterogenetic cortex, sensory processing, emotion regulation, memory consolidation, archipallium, older parts of brain, 3 or 4 layers, ~10% cerebral cortex, <todo: layers I-IV>
 * connectome <todo: description>
@@ -53,7 +53,7 @@ Ion channels are transmembrane protiens
 Calcium flows from outside to inside
 Some ion channels are calcuim gated.
 
-Voltage gated sodium channels are responsible for depolarization of cells durring a spike. The voltage gradiant over the plasma memebrane determine voltage gated ion channels opening or closomg. The lignads binding to the channel is what determines a ligand gated ion channels opening or closing. Classification of ion channel are voltage gated or ligand gated. 
+Voltage gated sodium channels are responsible for depolarization of cells durring a spike. The voltage gradiant over the plasma memebrane determine voltage gated ion channels opening or closomg. The lignads binding to the channel is what determines a ligand gated ion channels opening or closing. Classification of ion channel include; voltage gated, ligand gated, lipid gated, . 
 
 ### Hyperpolirization 
 voltage gated potassium channels Kv opening start hyperpolirization
