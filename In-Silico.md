@@ -257,3 +257,7 @@ Ion Channels
 * Gate, gating, 
 * Electrochemical gradient, 
 * Electrophysiology, 
+* Potential, activation, WP, neuron exitation, 
+* Potential, membrane, WP, ion flow i/o neuron membrane, 
+* Potential, synaptic, WP, ion 
+
