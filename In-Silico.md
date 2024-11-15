@@ -9,7 +9,7 @@
 * <todo: the number of cells, and different types, in the periferal nervous system PNS, everything else; somatic nervous system SNS, autonomic nervous system ANS, >
 
 ## Structures - pathways/networks 
-* sensory nervous system, function, map, sight (electromagnitism, photon, magnetism? electron?), taste (molecular, electron?), touch (mechanosensitive mechanical stress over a wide range of dynamic mechanical stimuli, stretch, pressure, shear, displacement, tension, temperature, ), smell (molecular, electron?), hearing (gas, liquid, pressure waves, ), 
+* sensory nervous system, function, map, sight (electromagnitism, photon, magnetism? electron?), taste (molecular, electron?), touch (mechanosensitive mechanical stress over a wide range of dynamic mechanical stimuli of pressure and distortion, stretch, shear, displacement, tension, temperature, ), smell (molecular, electron?), hearing (gas, liquid, pressure waves, ), 
 * isocortex/neocortex/homogenetic cortex, attention, momory, language, thought, telencephalon, most recently eveolved parts of brain, six layers, ~90% cerebral cortex, <todo: layers II-VI>
 * allocortex/paleocortex/heterogenetic cortex, sensory processing, emotion regulation, memory consolidation, archipallium, older parts of brain, 3 or 4 layers, ~10% cerebral cortex, <todo: layers I-IV>
 * connectome <todo: description>
