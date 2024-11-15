@@ -8,8 +8,27 @@
 * <todo: the number of cells, and different types, in the central nervous system CNS, brain and spinal cord?>
 * <todo: the number of cells, and different types, in the periferal nervous system PNS, everything else; somatic nervous system SNS, autonomic nervous system ANS, >
 
-## Structures - pathways/networks 
-* sensory nervous system, sensory modalities, sensory inputs, sight (electromagnitism, photon, ), taste (molecular, electron?), touch (somatosensory, mechanosensitive mechanical stress over a wide range of dynamic mechanical stimuli of pressure and distortion, stretch, shear, displacement, tension, vibration, ), nociception (somatosensory, noxios stimuli, pain, temperature, ), prorioception (somatosensory, balance, body position, ), smell (molecular, electron?), hearing (gas, liquid, pressure waves, volume, ), magnetoperception (electromagnitism, magnetism, electron, earths magnetic field, magnetosenstive neurons in the brain, cortex function cortical potentials, motor function motor potentials, neural occilations alpah & beta bands, )
+## Sensory Input - pathways/networks 
+* sensory nervous system, sensory modalities, sensory inputs, 
+* sight (electromagnitism, photon, ), taste (molecular, electron?), 
+* touch (somatosensory, mechanosensitive mechanical stress over a wide range of dynamic mechanical stimuli of pressure and distortion, stretch, shear, displacement, tension, vibration, ), 
+* nociception (somatosensory, noxios stimuli, pain, temperature, ), 
+* prorioception (somatosensory, balance, body position, ), 
+* smell (molecular, electron?), 
+* hearing (gas, liquid, pressure waves, volume, ), 
+* magnetoperception (electromagnitism, magnetism, electron, earths magnetic field, magnetosenstive neurons in the brain, cortex function cortical potentials, motor function motor potentials, neural occilations alpah & beta bands, )
+
+|  |
+|  |
+| Mechanical Stimuli > | Skin > | Tactile corpusle > | Nerve > | Spinal DR Ganglion > | Spinal Chord > | Principle Sensory Nucleus > | 
+|  |
+|  |
+|  |
+|  |
+
+Ref [WP](https://commons.wikimedia.org/wiki/File:Comprehensive_List_of_Relevant_Pathways_for_the_Somatosensory_System.png)
+
+## Structure Layers - bands, groups
 * isocortex/neocortex/homogenetic cortex, attention, momory, language, thought, telencephalon, most recently eveolved parts of brain, six layers, ~90% cerebral cortex, <todo: layers II-VI>
 * allocortex/paleocortex/heterogenetic cortex, sensory processing, emotion regulation, memory consolidation, archipallium, older parts of brain, 3 or 4 layers, ~10% cerebral cortex, <todo: layers I-IV>
 * connectome <todo: description>
@@ -204,12 +223,17 @@ Anatomy - nervous system
 * Type, Neuron, [WS](https://qbi.uq.edu.au/brain/brain-anatomy/types-neurons), Queensland Brain Institute QBI, 
 * Type, Neuron, Primer, [PDF](https://www.cell.com/current-biology/pdf/S0960-9822(04)00440-3.pdf), 2004, Cell 
 * Type, Organisation of cell types, [WS](https://nba.uth.tmc.edu/neuroscience/m/s1/chapter08.html), University of Texas UoT, states 360 billion non-neural glial cells
-* Neuron, CNS, Exitatory, [WP] , 80-90% of brains neurons are exitatory, 
-* Neuron, CNS, Inhibitory, [WP], [WS](https://www.brainfacts.org/brain-anatomy-and-function/cells-and-circuits/2021/how-inhibitory-neurons-shape-the-brains-code-100621), BrainFacts org, only 10-20% of brains neurons are inhibitory, GABA, endocannabinoids,
-* Neuron, Sensory, [WP]
-* Neuron, Sensory, PNS, thermoceptor, 
-* Neuron, Sensory, PNS, nociceptor, 
-* Neuron, Sensory, CNS, magnetoceptor,   
+* Neuron, Brain, CNS, Exitatory, [WP] , 80-90% of brains neurons are exitatory, 
+* Neuron, Brain, CNS, Inhibitory, [WP], [WS](https://www.brainfacts.org/brain-anatomy-and-function/cells-and-circuits/2021/how-inhibitory-neurons-shape-the-brains-code-100621), BrainFacts org, only 10-20% of brains neurons are inhibitory, GABA, endocannabinoids,
+* Neuron, Sensory, [WP], afferent neurons, 
+* Neuron, Sensory, PNS, cutaneous receptor, touch, light touch, 
+* Neuron, Sensory, PNS, tactile corpusle (meissners corpusle), mechanoceptor, pressure, vibration, 
+* Neuron, Sensory, PNS, thermoceptor, temperature, 
+* Neuron, Sensory, PNS, nociceptor, temperature, pain
+* Neuron, Sensory, PNS? dorsal root ganglion, periferal, 
+* Neuron, Sensory, PNS, trigeminal nerve, cranial nerve V CNV, 
+* Neuron, Sensory, CNS, magnetoceptor, magnetism, brain neurons, 
+* 
 
 Classification, data dictionaries, taxonomies, ontologies, 
 * Cell Taxonomies [WS](https://portal.brain-map.org/cell-types/classes), Allan Brain Map, Allan Institue, 
