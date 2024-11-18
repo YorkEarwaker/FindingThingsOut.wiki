@@ -249,7 +249,7 @@ Anatomy - neurons
 * Neuron, Sensory, PNS, nociceptor, temperature, pain
 * Neuron, Sensory, PNS? dorsal root ganglion, periferal, 
 * Neuron, Sensory, PNS, trigeminal nerve, cranial nerve V CNV, 
-* Neuron, Sensory, PNS, terminal nerve, cranial nerve zero CN 0, reproduction? mate selection? sex pheromones, no direct connection to olfactory bulb. Link to Kallmann syndrome, 
+* Neuron, Sensory, PNS, terminal nerve, cranial nerve zero CN 0, [WP](https://en.wikipedia.org/wiki/Terminal_nerve) reproduction? mate selection? sex pheromones, no direct connection to olfactory bulb. Link to Kallmann syndrome, 
 * Neuron, Sensory, PNS, olfactory nerve, cranial nerve zero CN 1, 
 * Neuron, Sensory, PNS, optic nerve, cranial nerve zero CN 2, 
 * Neuron, Sensory, CNS, magnetoceptor, magnetism, brain neurons, 
