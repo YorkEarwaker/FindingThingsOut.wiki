@@ -219,8 +219,23 @@ Tools
 * Channelpedia [WS](https://portal.bluebrain.epfl.ch/resources/data/ion-channels/) - knowledge-based framework centered on genetically expressed ion channel models
 * NeuroMorpho .org, [WS](https://neuromorpho.org/), 1000+ neuron types, centrally curated inventorys of digitally reconstructed neurons and glia 
 
+Classification, data dictionaries, taxonomies, ontologies, 
+* Cell Taxonomies [WS](https://portal.brain-map.org/cell-types/classes), Allan Brain Map, Allan Institue, 
+* Cell Anotation Schema CAS [GH](https://github.com/cellannotation/cell-annotation-schema) BICAN, Human Cell Atlas, data & metadata cell taxonomies, 
+* SC FAIR org, [WS](https://sc-fair.org/),  Single-cell genomics
+* Cell Ontology CL, [GH](https://cell-ontology.github.io/), [WS](https://obofoundry.org/ontology/cl), OBOFoundry, 
+* ...
+
 Anatomy - nervous system
 * Anotomical terminology, [WP](https://en.wikipedia.org/wiki/Anatomical_terminology)
+* Anotomical terms of neuroanatomy [WP](https://en.wikipedia.org/wiki/Anatomical_terms_of_neuroanatomy)
+
+Anatomy - brain regions
+* Association cortex, [WP](https://en.wikipedia.org/wiki/Association_cortex)
+* Perirhinal cortex, [WP](https://en.wikipedia.org/wiki/Perirhinal_cortex)
+* Somatosensory cortex, primary, [WP](https://en.wikipedia.org/wiki/Primary_somatosensory_cortex)
+
+Anatomy - neurons
 * Type, Glia, 
 * Type, Neuron, [WS](https://qbi.uq.edu.au/brain/brain-anatomy/types-neurons), Queensland Brain Institute QBI, 
 * Type, Neuron, Primer, [PDF](https://www.cell.com/current-biology/pdf/S0960-9822(04)00440-3.pdf), 2004, Cell 
@@ -236,17 +251,6 @@ Anatomy - nervous system
 * Neuron, Sensory, PNS, trigeminal nerve, cranial nerve V CNV, 
 * Neuron, Sensory, CNS, magnetoceptor, magnetism, brain neurons, 
 * 
-
-Classification, data dictionaries, taxonomies, ontologies, 
-* Cell Taxonomies [WS](https://portal.brain-map.org/cell-types/classes), Allan Brain Map, Allan Institue, 
-* Cell Anotation Schema CAS [GH](https://github.com/cellannotation/cell-annotation-schema) BICAN, Human Cell Atlas, data & metadata cell taxonomies, 
-* SC FAIR org, [WS](https://sc-fair.org/),  Single-cell genomics
-* Cell Ontology CL, [GH](https://cell-ontology.github.io/), [WS](https://obofoundry.org/ontology/cl), OBOFoundry, 
-* ...
-
-Brain regions
-* Association cortex, [WP](https://en.wikipedia.org/wiki/Association_cortex)
-* Perirhinal cortex, [WP](https://en.wikipedia.org/wiki/Perirhinal_cortex)
 
 Ion Channels
 * Channel, Chloride, [WP](https://en.wikipedia.org/wiki/Chloride_channel)
