@@ -207,17 +207,24 @@ Ion Channel Chemistry
 
 Papers
 * Reconstruction and Simulation of Neocortical Microcircuitry, 8 October 2015, Markram et al., 2015, Cell 163, 456–492, 2015, Elsevier Inc. [DOI](http://dx.doi.org/10.1016/j.cell.2015.09.029), [PDF](https://www.cell.com/cell/pdf/S0092-8674(15)01191-5.pdf)
+* Sex differences in the structural connectome of the human brain, 2014, M. Ingalhalikar, A. Smith, D. Parker, T.D. Satterthwaite, M.A. Elliott, K. Ruparel, H. Hakonarson, R.E. Gur, R.C. Gur, R. Verma, Proc. Natl. Acad. Sci. U.S.A. 111 (2) 823-828, [DOI](https://doi.org/10.1073/pnas.1316909110), [WS](https://www.pnas.org/doi/10.1073/pnas.1316909110)
 
 MOOCs
 * Simulation Neuroscience, [WS](https://portal.bluebrain.epfl.ch/resources/online-learning/simulation-neuroscience/), Blue Brain Project, EPFL, 
 
 Software
 * Neuro-M neuro morphology type db
+* FreeSurfer, implementation of the Desikan atlas, 
 
 Tools
 * Guide to Pharmacology, [WS](https://www.guidetopharmacology.org/) - The International Union of Basic and Clinical Pharmacology (IUPHAR) / British Pharmacological Society (BPS) Guide to Pharmacology
 * Channelpedia [WS](https://portal.bluebrain.epfl.ch/resources/data/ion-channels/) - knowledge-based framework centered on genetically expressed ion channel models
 * NeuroMorpho .org, [WS](https://neuromorpho.org/), 1000+ neuron types, centrally curated inventorys of digitally reconstructed neurons and glia 
+
+Parcellation schmemes - brain atlas, brain map
+* Desikan atlas, brain parcellation scheme, lacks anatomical structure detail of each parcell, 
+* Schaefer atlas
+* Yeo atlas
 
 Classification, data dictionaries, taxonomies, ontologies, 
 * Cell Taxonomies [WS](https://portal.brain-map.org/cell-types/classes), Allan Brain Map, Allan Institue, 
