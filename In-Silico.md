@@ -267,7 +267,8 @@ Anatomy - neurons
 * Neuron, Sensory, PNS, L cone, long wave, photon, female-specific L cone types, LA180 L cone subtype
 * Neuron, Sensory, PNS, M cone, medium wave, photon, 
 * Neuron, Sensory, PNS, S cone, short wave, photon, 
-* Neuron, Sensory, PNS, tetrachromacy, most being trichromacy, 
+* Neuron, Sensory, PNS, tirchromacy, three cones L M S, most being trichromacy, 
+* Neuron, Sensory, PNS, tetrachromacy, [WP](https://en.wikipedia.org/wiki/Tetrachromacy), four cones x L M S, one woman is reported tetrachromatic L L' M S, 
 * Neuron, Sensory, CNS, magnetoceptor, magnetism, brain neurons, 
 
 Ion Channels
