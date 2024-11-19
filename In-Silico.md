@@ -263,9 +263,12 @@ Anatomy - neurons
 * Neuron, Sensory, PNS, terminal nerve, cranial nerve zero CN 0, [WP](https://en.wikipedia.org/wiki/Terminal_nerve) reproduction? mate selection? sex pheromones, no direct connection to olfactory bulb. Link to Kallmann syndrome, 
 * Neuron, Sensory, PNS, olfactory nerve, cranial nerve zero CN 1, most ancient of the senses, the olfactory epithelium protective layer of cells also has 347 different types of sensory neurons, 
 * Neuron, Sensory, PNS, optic nerve, cranial nerve zero CN 2, 
-* Neuron, Sensory, PNS, cone cell, [WP](https://en.wikipedia.org/wiki/Cone_cell), female-specific L cone types, LA180 L cone subtype
+* Neuron, Sensory, PNS, cone cell, [WP](https://en.wikipedia.org/wiki/Cone_cell), 
+* Neuron, Sensory, PNS, L cone, long wave, photon, female-specific L cone types, LA180 L cone subtype
+* Neuron, Sensory, PNS, M cone, medium wave, photon, 
+* Neuron, Sensory, PNS, S cone, short wave, photon, 
+* Neuron, Sensory, PNS, tetrachromacy, most being trichromacy, 
 * Neuron, Sensory, CNS, magnetoceptor, magnetism, brain neurons, 
-* 
 
 Ion Channels
 * Channel, Chloride, [WP](https://en.wikipedia.org/wiki/Chloride_channel)
