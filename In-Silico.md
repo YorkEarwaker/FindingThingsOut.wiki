@@ -271,6 +271,8 @@ Anatomy - neurons
 * Neuron, Sensory, PNS, S cone, short wave, photon, 
 * Neuron, Sensory, PNS, tirchromacy, three cones L M S, most being trichromacy, 
 * Neuron, Sensory, PNS, tetrachromacy, [WP](https://en.wikipedia.org/wiki/Tetrachromacy), four cones x L M S, one woman is reported tetrachromatic L L' M S, 
+* Neuron, Sensory, CNS, Aδ-fibers, myelinated, thicker than C-fibers, 
+* Neuron, Sensory, PNS, C-fibers, unmyelinated so slower conduction velocity, transmit sensory modalities of; pain, temperature, mechanical stimulation like vibration and pressure, affected by inflammatory mediators and neurotransmitters, 
 * Neuron, Sensory, CNS, magnetoceptor, magnetism, brain neurons, 
 
 Ion Channels
