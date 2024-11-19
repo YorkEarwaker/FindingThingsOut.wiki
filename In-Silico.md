@@ -209,7 +209,7 @@ Papers
 * Reconstruction and Simulation of Neocortical Microcircuitry, 8 October 2015, Markram et al., 2015, Cell 163, 456–492, 2015, Elsevier Inc. [DOI](http://dx.doi.org/10.1016/j.cell.2015.09.029), [PDF](https://www.cell.com/cell/pdf/S0092-8674(15)01191-5.pdf)
 * Sex differences in the structural connectome of the human brain, 2014, M. Ingalhalikar, A. Smith, D. Parker, T.D. Satterthwaite, M.A. Elliott, K. Ruparel, H. Hakonarson, R.E. Gur, R.C. Gur, R. Verma, Proc. Natl. Acad. Sci. U.S.A. 111 (2) 823-828, [DOI](https://doi.org/10.1073/pnas.1316909110), [WS](https://www.pnas.org/doi/10.1073/pnas.1316909110)
 * Desikan-Killiany-Tourville Atlas Compatible Version of M-CRIB Neonatal Parcellated Whole Brain Atlas: The M-CRIB 2.0, 05 February 2019, Bonnie Alexander etal, Front. Neurosci., Sec. Brain Imaging Methods, Volume 13 - 2019, [DOI](https://doi.org/10.3389/fnins.2019.00034), [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC6371012/)
-* Surgically induced neuropathic pain: understanding the perioperative process, March 2013, Borsook D, Kussman BD, George E, Becerra LR, Burke DW., Ann Surg. 2013 Mar;257(3):403-12. [DOI](doi://10.1097/SLA.0b013e3182701a7b). PMID: 23059501; PMCID: PMC3546123. [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC3546123/)
+* Surgically induced neuropathic pain: understanding the perioperative process, March 2013, Borsook D, Kussman BD, George E, Becerra LR, Burke DW., Ann Surg. 2013 Mar;257(3):403-12. [DOI](https://doi.org/10.1097/SLA.0b013e3182701a7b) . PMID: 23059501; PMCID: PMC3546123. [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC3546123/)
 
 MOOCs
 * Simulation Neuroscience, [WS](https://portal.bluebrain.epfl.ch/resources/online-learning/simulation-neuroscience/), Blue Brain Project, EPFL, 
