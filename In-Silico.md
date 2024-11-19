@@ -25,7 +25,8 @@ Ref [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC5632821/table/T1/)
 * GL, granular layer
 
 ## Sensory Input - pathways/networks 
-* sensory nervous system, sensory modalities, sensory inputs, 
+* sensory nervous system, 
+* sensory modalities, sensory inputs, 
 * sight (electromagnitism, photon, ), taste (molecular, electron?), 
 * touch (somatosensory, mechanosensitive mechanical stress over a wide range of dynamic mechanical stimuli of pressure and distortion, stretch, shear, displacement, tension, vibration, ), 
 * nociception (somatosensory, noxios stimuli, pain, temperature, ), 
