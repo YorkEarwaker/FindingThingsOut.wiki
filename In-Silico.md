@@ -247,22 +247,23 @@ Classification, data dictionaries, taxonomies, ontologies,
 Anatomy - nervous system
 * Anotomical terminology, [WP](https://en.wikipedia.org/wiki/Anatomical_terminology)
 * Anotomical terms of neuroanatomy [WP](https://en.wikipedia.org/wiki/Anatomical_terms_of_neuroanatomy)
-* Topographic map, end to end system map, input to throughput, sensory receptor points mapped to sensory processing points, input neurons to process neurons, e.g. epithelial surface neurons to cortical brain neurons, 
+* Topographic map, end to end system map, input to throughput, PNS to CNS, sensory receptor points mapped to sensory processing points, input neurons to process neurons, found in all sensory systems and most motor systems, e.g. epithelial surface neurons to cortical brain neurons, e.g. effoctor system (musculature) to 
 * Retinotopic map, vision, bordering pionts on the retina to bordering points in the primary visual cortex, 
-* Somatotopic map, touch, 
+* Somatotopic map, touch, somatosensory homunculus, 
+* Tonotopic map, sound, different pitches are processed in adjacent points in the primary auditory cortex 
 
 Anatomy - brain regions
 * List of regions of the brain, [WP](https://en.wikipedia.org/wiki/List_of_regions_in_the_human_brain)
-* Cortex, Association, [WP](https://en.wikipedia.org/wiki/Association_cortex)
+* Cortex, Association, [WP](https://en.wikipedia.org/wiki/Association_cortex), perceptual meaning, language, abstract thought, 
 * Cortex, Perirhinal, [WP](https://en.wikipedia.org/wiki/Perirhinal_cortex)
 * Cortex, Sensory, [WP](https://en.wikipedia.org/wiki/Sensory_cortex), all cortecies related to sensatioin, including: S1, S2, visual cortex, auditory cortex, gustatory cortex, somatosensory association cortex, 
 * Cortex, Sensory, Primary sensory areas, [WP](https://en.wikipedia.org/wiki/Primary_sensory_areas)
 * Cortex, Sensory, Somatosensory, primary, S1, SI, [WP](https://en.wikipedia.org/wiki/Primary_somatosensory_cortex), touch, pressure, vibration, Broadmann area 3, 1, 2, BA1, BA2, BA3 (3a, 3b), 
 * Cortex, Sensory, Somatosensory, secondary, S2, SII, WP, Broadman Area  
-* Cortex, Sensory, auditory, AC, primary, PAC, hearing
-* Cortex, Sensory, olfactory, OC, primary, POC, smell, 
-* Cortex, Sensory, gustatory, GC, primary, PGC, taste
-* Cortex, Sensory, visual, VC, primary, PVC, V1, striate cortex, sight, Broadmann area 17, BA17
+* Cortex, Sensory, auditory, , primary, , hearing
+* Cortex, Sensory, gustatory, GC, primary, , taste
+* Cortex, Sensory, olfactory, , primary, POC, smell, 
+* Cortex, Sensory, visual, , primary, , V1, sight, striate cortex, Broadmann area 17, BA17
 * ...
 
 Anatomy - neurons
