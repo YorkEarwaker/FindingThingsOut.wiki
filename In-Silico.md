@@ -245,9 +245,11 @@ Anatomy - nervous system
 * Anotomical terms of neuroanatomy [WP](https://en.wikipedia.org/wiki/Anatomical_terms_of_neuroanatomy)
 
 Anatomy - brain regions
+* List of regions of the brain, [WP](https://en.wikipedia.org/wiki/List_of_regions_in_the_human_brain)
 * Association cortex, [WP](https://en.wikipedia.org/wiki/Association_cortex)
 * Perirhinal cortex, [WP](https://en.wikipedia.org/wiki/Perirhinal_cortex)
-* Somatosensory cortex, primary, [WP](https://en.wikipedia.org/wiki/Primary_somatosensory_cortex)
+* Somatosensory cortex, primary, S1, [WP](https://en.wikipedia.org/wiki/Primary_somatosensory_cortex), Broadman Area 3, 1, 2, BA1, BA2, BA3 (3a, 3b),  
+* Somatosensory cortex, secondary, S2 WP, Broadman Area  
 
 Anatomy - neurons
 * Type, Glia, 
