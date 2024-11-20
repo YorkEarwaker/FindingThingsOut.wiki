@@ -265,8 +265,8 @@ Anatomy - brain regions
 * Cortex, sensory, gustatory, GC, primary, , taste
 * Cortex, sensory, olfactory, , primary, POC, smell, 
 * Cortex, sensory, visual, , primary, , V1, sight, striate cortex, Broadmann area 17, BA17
-* List of thalmic nuclei, 
-* Thalamus, [WP](https://en.wikipedia.org/wiki/Thalamus), thalamacortical radiations, projection of nerve fibers to cerebral cortex in all directions, hub-like connection and information exchange, all parts of cerebral cortex (to date) innervate - supply nerves to - the thalamus, ~60 thalmic nuclei, 
+* List of thalamic nuclei, 
+* Thalamus, [WP](https://en.wikipedia.org/wiki/Thalamus), thalamacortical radiations, projection of nerve fibers to cerebral cortex in all directions, hub-like connection and information exchange, all parts of cerebral cortex (to date) innervate - supply nerves to - the thalamus, ~60 thalamic nuclei, 
 * Thalamus, nuclei, sensory, visual, lateral geniculate nucleus LG, LGN, 
 * 
 
