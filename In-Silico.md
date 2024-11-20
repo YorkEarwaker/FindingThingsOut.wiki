@@ -253,11 +253,11 @@ Anatomy - brain regions
 * Cortex, Sensory, Primary sensory areas, [WP](https://en.wikipedia.org/wiki/Primary_sensory_areas)
 * Cortex, Sensory, Somatosensory, primary, S1, SI, [WP](https://en.wikipedia.org/wiki/Primary_somatosensory_cortex), touch, pressure, vibration, Broadman Area 3, 1, 2, BA1, BA2, BA3 (3a, 3b), 
 * Cortex, Sensory, Somatosensory, secondary, S2, SII, WP, Broadman Area  
-* Cortex, Sensory, auditory, primary, hearing
-* Cortex, Sensory, olfactory, primary, POC, smell, 
-* Cortex, Sensory, gustatory, taste
-* Cortex, Sensory, visual, primary, V1, sight, 
-* 
+* Cortex, Sensory, auditory, AC, primary, PAC, hearing
+* Cortex, Sensory, olfactory, OC, primary, POC, smell, 
+* Cortex, Sensory, gustatory, GC, primary, PGC, taste
+* Cortex, Sensory, visual, VC, primary, PVC, V1, sight, 
+* ...
 
 Anatomy - neurons
 * Type, Glia, 
