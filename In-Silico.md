@@ -247,7 +247,8 @@ Classification, data dictionaries, taxonomies, ontologies,
 Anatomy - nervous system
 * Anotomical terminology, [WP](https://en.wikipedia.org/wiki/Anatomical_terminology)
 * Anotomical terms of neuroanatomy [WP](https://en.wikipedia.org/wiki/Anatomical_terms_of_neuroanatomy)
-* Topographic map, end to end system map, input to throughput, PNS to CNS, sensory receptor points mapped to sensory processing points, input neurons to process neurons, found in all sensory systems and most motor systems, e.g. epithelial surface neurons to cortical brain neurons, e.g. effoctor system (musculature) to 
+* Neuroanatomy, 
+* Topographic map, [WP](https://en.wikipedia.org/wiki/Topographic_map_(neuroanatomy)), end to end system map, input to throughput, PNS to CNS, sensory receptor points mapped to sensory processing points, input neurons to process neurons, found in all sensory systems and most motor systems, e.g. epithelial surface neurons to cortical brain neurons, e.g. effoctor system (musculature) to 
 * Retinotopic map, vision, bordering pionts on the retina to bordering points in the primary visual cortex, 
 * Somatotopic map, touch, somatosensory homunculus, 
 * Tonotopic map, sound, different pitches are processed in adjacent points in the primary auditory cortex 
