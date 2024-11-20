@@ -249,23 +249,26 @@ Anatomy - nervous system
 * Anotomical terms of neuroanatomy [WP](https://en.wikipedia.org/wiki/Anatomical_terms_of_neuroanatomy)
 * Neuroanatomy, 
 * Topographic map, [WP](https://en.wikipedia.org/wiki/Topographic_map_(neuroanatomy)), end to end system map, input to throughput, PNS to CNS, sensory receptor points mapped to sensory processing points, input neurons to process neurons, found in all sensory systems and most motor systems, e.g. epithelial surface neurons to cortical brain neurons, e.g. effoctor system (musculature) to (CNS like) cortical brain neurons, 
-* Retinotopic map, vision, bordering pionts on the retina to bordering points in lateral geniculate nucleus of the thalamus and in primary visual cortex, 
+* Retinotopic map, vision, bordering pionts on the retina to bordering points in lateral geniculate nucleus of the thalamus and in primary visual cortex, similar occular dominance maps and coccular orientation maps, 
 * Somatotopic map, touch, somatosensory homunculus, 
 * Tonotopic map, sound, different pitches are processed in adjacent points in the primary auditory cortex 
 
 Anatomy - brain regions
 * List of regions of the brain, [WP](https://en.wikipedia.org/wiki/List_of_regions_in_the_human_brain)
-* Cortex, Association, [WP](https://en.wikipedia.org/wiki/Association_cortex), perceptual meaning, language, abstract thought, 
-* Cortex, Perirhinal, [WP](https://en.wikipedia.org/wiki/Perirhinal_cortex)
-* Cortex, Sensory, [WP](https://en.wikipedia.org/wiki/Sensory_cortex), all cortecies related to sensatioin, including: S1, S2, visual cortex, auditory cortex, gustatory cortex, somatosensory association cortex, 
-* Cortex, Sensory, Primary sensory areas, [WP](https://en.wikipedia.org/wiki/Primary_sensory_areas)
-* Cortex, Sensory, Somatosensory, primary, S1, SI, [WP](https://en.wikipedia.org/wiki/Primary_somatosensory_cortex), touch, pressure, vibration, Broadmann area 3, 1, 2, BA1, BA2, BA3 (3a, 3b), 
-* Cortex, Sensory, Somatosensory, secondary, S2, SII, WP, Broadman Area  
-* Cortex, Sensory, auditory, , primary, , hearing
-* Cortex, Sensory, gustatory, GC, primary, , taste
-* Cortex, Sensory, olfactory, , primary, POC, smell, 
-* Cortex, Sensory, visual, , primary, , V1, sight, striate cortex, Broadmann area 17, BA17
-* ...
+* Cortex, association, [WP](https://en.wikipedia.org/wiki/Association_cortex), perceptual meaning, language, abstract thought, 
+* Cortex, perirhinal, [WP](https://en.wikipedia.org/wiki/Perirhinal_cortex)
+* Cortex, sensory, [WP](https://en.wikipedia.org/wiki/Sensory_cortex), all cortecies related to sensatioin, including: S1, S2, visual cortex, auditory cortex, gustatory cortex, somatosensory association cortex, 
+* Cortex, sensory, Primary sensory areas, [WP](https://en.wikipedia.org/wiki/Primary_sensory_areas)
+* Cortex, sensory, somatosensory, primary, S1, SI, [WP](https://en.wikipedia.org/wiki/Primary_somatosensory_cortex), touch, pressure, vibration, Broadmann area 3, 1, 2, BA1, BA2, BA3 (3a, 3b), 
+* Cortex, sensory, somatosensory, secondary, S2, SII, WP, Broadman Area  
+* Cortex, sensory, auditory, , primary, , hearing
+* Cortex, sensory, gustatory, GC, primary, , taste
+* Cortex, sensory, olfactory, , primary, POC, smell, 
+* Cortex, sensory, visual, , primary, , V1, sight, striate cortex, Broadmann area 17, BA17
+* List of thalmic nuclei, 
+* Thalamus, [WP](https://en.wikipedia.org/wiki/Thalamus), thalamacortical radiations, projection of nerve fibers to cerebral cortex in all directions, hub-like connection and information exchange, all parts of cerebral cortex (to date) innervate - supply nerves to - the thalamus, ~60 thalmic nuclei, 
+* Thalamus, nuclei, sensory, visual, lateral geniculate nucleus LG, LGN, 
+* 
 
 Anatomy - neurons
 * Type, Glia, 
