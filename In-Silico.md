@@ -27,13 +27,14 @@ Ref [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC5632821/table/T1/)
 ## Sensory Input - pathways/networks 
 * sensory nervous system, 
 * sensory modalities, sensory inputs, 
-* sight (electromagnitism, photon, ), taste (molecular, electron?), 
-* touch (somatosensory, mechanosensitive mechanical stress over a wide range of dynamic mechanical stimuli of pressure and distortion, stretch, shear, displacement, tension, vibration, ), 
-* nociception (somatosensory, noxios stimuli, pain, temperature, ), 
-* prorioception (somatosensory, balance, body position, ), 
-* smell (molecular, electron?), 
-* hearing (gas, liquid, pressure waves, volume, ), 
-* magnetoperception (electromagnitism, magnetism, electron, earths magnetic field, magnetosenstive neurons in the brain, cortex function cortical potentials, motor function motor potentials, neural occilations alpah & beta bands, )
+* sight, vision, electromagnitism, photon,
+* taste, gustatory, molecular, electron?
+* touch, somatosensory, mechanosensitive mechanical stress over a wide range of dynamic mechanical stimuli of pressure and distortion, stretch, shear, displacement, tension, vibration, 
+* nociception, somatosensory, noxios stimuli, pain, temperature, 
+* prorioception, somatosensory, balance, body position, sense of self in space, 
+* smell, olfactory, molecular, electron?, only sensory system not routed through the thalamus, only sensory system with direct connecton to limbic system, <todo: confirm; most ancient of the sensory modalities?, billions of years of evolution?>, 
+* hearing, auditory, gas, liquid, pressure waves, volume, 
+* magnetoperception, electromagnitism, magnetism, electron, earths magnetic field, magnetosenstive neurons in the brain, cortex function cortical potentials, motor function motor potentials, neural occilations alpah & beta bands, 
 
 | 1 |  | 2 |  | 3 |  | 4 |  | 5 |  | 6 |  | 7 |  | 8 |  | 9 |  | 10 |  | 11 |  | 12 |   | 13 |  
 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
@@ -248,8 +249,10 @@ Anatomy - brain regions
 * List of regions of the brain, [WP](https://en.wikipedia.org/wiki/List_of_regions_in_the_human_brain)
 * Association cortex, [WP](https://en.wikipedia.org/wiki/Association_cortex)
 * Perirhinal cortex, [WP](https://en.wikipedia.org/wiki/Perirhinal_cortex)
-* Somatosensory cortex, primary, S1, [WP](https://en.wikipedia.org/wiki/Primary_somatosensory_cortex), Broadman Area 3, 1, 2, BA1, BA2, BA3 (3a, 3b),  
-* Somatosensory cortex, secondary, S2 WP, Broadman Area  
+* Primary sensory areas, [WP](https://en.wikipedia.org/wiki/Primary_sensory_areas)
+* Sensory cortex, [WP](https://en.wikipedia.org/wiki/Sensory_cortex), all cortecies related to sensatioin, including: S1, S2, visual cortex, auditory cortex, gustatory cortex, somatosensory association cortex, 
+* Somatosensory cortex, primary, S1, SI, [WP](https://en.wikipedia.org/wiki/Primary_somatosensory_cortex), Broadman Area 3, 1, 2, BA1, BA2, BA3 (3a, 3b), trouch, pressure, 
+* Somatosensory cortex, secondary, S2, SII, WP, Broadman Area  
 
 Anatomy - neurons
 * Type, Glia, 
