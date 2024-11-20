@@ -225,7 +225,9 @@ Tools
 * Guide to Pharmacology, [WS](https://www.guidetopharmacology.org/) - The International Union of Basic and Clinical Pharmacology (IUPHAR) / British Pharmacological Society (BPS) Guide to Pharmacology
 * Channelpedia [WS](https://portal.bluebrain.epfl.ch/resources/data/ion-channels/) - knowledge-based framework centered on genetically expressed ion channel models
 * NeuroMorpho .org, [WS](https://neuromorpho.org/), 1000+ neuron types, centrally curated inventorys of digitally reconstructed neurons and glia 
-* Human Brain .info [WS](https://www.thehumanbrain.info/), ** looks like an excellent tool, many different veiwpoints, some content restricted access, 
+* Brain Maps .org, [WS](https://brainmaps.org/index.php), neuro imaging, several species, genes, connectivity, ...
+* Human Brain .info, [WS](https://www.thehumanbrain.info/), ** looks like an excellent tool, many different veiwpoints, some content restricted access, 
+* 
 
 Parcellation schmemes - brain atlas, brain map
 * Desikan atlas, brain parcellation scheme, lacks anatomical structure detail of each parcell, 
@@ -245,6 +247,9 @@ Classification, data dictionaries, taxonomies, ontologies,
 Anatomy - nervous system
 * Anotomical terminology, [WP](https://en.wikipedia.org/wiki/Anatomical_terminology)
 * Anotomical terms of neuroanatomy [WP](https://en.wikipedia.org/wiki/Anatomical_terms_of_neuroanatomy)
+* Topographic map, end to end system map, input to throughput, sensory receptor points mapped to sensory processing points, input neurons to process neurons, e.g. epithelial surface neurons to cortical brain neurons, 
+* Retinotopic map, vision, bordering pionts on the retina to bordering points in the primary visual cortex, 
+* Somatotopic map, touch, 
 
 Anatomy - brain regions
 * List of regions of the brain, [WP](https://en.wikipedia.org/wiki/List_of_regions_in_the_human_brain)
