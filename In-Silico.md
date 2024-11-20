@@ -25,14 +25,14 @@ Ref [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC5632821/table/T1/)
 * GL, granular layer
 
 ## Sensory Input - pathways/networks 
-* sensory nervous system, 
+* sensory nervous system, sensory map, 
 * sensory modalities, sensory inputs, 
 * sight, vision, electromagnitism, photon,
 * taste, gustatory, molecular, electron?
 * touch, somatosensory, mechanosensitive mechanical stress over a wide range of dynamic mechanical stimuli of pressure and distortion, stretch, shear, displacement, tension, vibration, 
 * nociception, somatosensory, noxios stimuli, pain, temperature, 
-* prorioception, somatosensory, balance, body position, sense of self in space, 
-* smell, olfactory, molecular, electron?, only sensory system not routed through the thalamus, only sensory system with direct connecton to limbic system, <todo: confirm; most ancient of the sensory modalities?, billions of years of evolution?>, 
+* prorioception, somatosensory, balance, body position, sense of self in space, <todo: motor map and association corticies? >
+* smell, olfactory, molecular, electron?, only sensory system not routed through the thalamus, only sensory system with direct connecton to limbic system, <todo: confirm; most ancient of the sensory modalities?, billions of years of evolution? >, 
 * hearing, auditory, gas, liquid, pressure waves, volume, 
 * magnetoperception, electromagnitism, magnetism, electron, earths magnetic field, magnetosenstive neurons in the brain, cortex function cortical potentials, motor function motor potentials, neural occilations alpah & beta bands, 
 
