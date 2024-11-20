@@ -283,10 +283,10 @@ Anatomy - neurons
 * Neuron, Sensory, PNS, thermoceptor, temperature, 
 * Neuron, Sensory, PNS, nociceptor, temperature, pain
 * Neuron, Sensory, PNS? dorsal root ganglion, periferal, 
-* Neuron, Sensory, PNS, trigeminal nerve, cranial nerve V CNV, 
 * Neuron, Sensory, PNS, terminal nerve, cranial nerve zero CN 0, [WP](https://en.wikipedia.org/wiki/Terminal_nerve) reproduction? mate selection? sex pheromones, no direct connection to olfactory bulb. Link to Kallmann syndrome, 
-* Neuron, Sensory, PNS, olfactory nerve, cranial nerve zero CN 1, most ancient of the senses, the olfactory epithelium protective layer of cells also has 347 different types of sensory neurons, 
-* Neuron, Sensory, PNS, optic nerve, cranial nerve zero CN 2, 
+* Neuron, Sensory, PNS, olfactory nerve, cranial nerve one CN 1, most ancient of the senses, the olfactory epithelium protective layer of cells also has 347 different types of sensory neurons, 
+* Neuron, Sensory, PNS, optic nerve, cranial nerve zero CN 2, CN2, II CNII
+* Neuron, Sensory, PNS, trigeminal nerve, cranial nerve five CN 5, CN5, V CNV, 
 * Neuron, Sensory, PNS, cone cell, [WP](https://en.wikipedia.org/wiki/Cone_cell), 
 * Neuron, Sensory, PNS, L cone, long wave, photon, female-specific L cone types, LA180 L cone subtype
 * Neuron, Sensory, PNS, M cone, medium wave, photon, 
