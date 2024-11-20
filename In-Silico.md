@@ -247,12 +247,17 @@ Anatomy - nervous system
 
 Anatomy - brain regions
 * List of regions of the brain, [WP](https://en.wikipedia.org/wiki/List_of_regions_in_the_human_brain)
-* Association cortex, [WP](https://en.wikipedia.org/wiki/Association_cortex)
-* Perirhinal cortex, [WP](https://en.wikipedia.org/wiki/Perirhinal_cortex)
-* Primary sensory areas, [WP](https://en.wikipedia.org/wiki/Primary_sensory_areas)
-* Sensory cortex, [WP](https://en.wikipedia.org/wiki/Sensory_cortex), all cortecies related to sensatioin, including: S1, S2, visual cortex, auditory cortex, gustatory cortex, somatosensory association cortex, 
-* Somatosensory cortex, primary, S1, SI, [WP](https://en.wikipedia.org/wiki/Primary_somatosensory_cortex), Broadman Area 3, 1, 2, BA1, BA2, BA3 (3a, 3b), trouch, pressure, 
-* Somatosensory cortex, secondary, S2, SII, WP, Broadman Area  
+* Cortex, Association, [WP](https://en.wikipedia.org/wiki/Association_cortex)
+* Cortex, Perirhinal, [WP](https://en.wikipedia.org/wiki/Perirhinal_cortex)
+* Cortex, Sensory, [WP](https://en.wikipedia.org/wiki/Sensory_cortex), all cortecies related to sensatioin, including: S1, S2, visual cortex, auditory cortex, gustatory cortex, somatosensory association cortex, 
+* Cortex, Sensory, Primary sensory areas, [WP](https://en.wikipedia.org/wiki/Primary_sensory_areas)
+* Cortex, Sensory, Somatosensory, primary, S1, SI, [WP](https://en.wikipedia.org/wiki/Primary_somatosensory_cortex), touch, pressure, vibration, Broadman Area 3, 1, 2, BA1, BA2, BA3 (3a, 3b), 
+* Cortex, Sensory, Somatosensory, secondary, S2, SII, WP, Broadman Area  
+* Cortex, Sensory, auditory, primary, hearing
+* Cortex, Sensory, olfactory, primary, POC, smell, 
+* Cortex, Sensory, gustatory, taste
+* Cortex, Sensory, visual, primary, V1, sight, 
+* 
 
 Anatomy - neurons
 * Type, Glia, 
