@@ -225,6 +225,7 @@ Tools
 * Guide to Pharmacology, [WS](https://www.guidetopharmacology.org/) - The International Union of Basic and Clinical Pharmacology (IUPHAR) / British Pharmacological Society (BPS) Guide to Pharmacology
 * Channelpedia [WS](https://portal.bluebrain.epfl.ch/resources/data/ion-channels/) - knowledge-based framework centered on genetically expressed ion channel models
 * NeuroMorpho .org, [WS](https://neuromorpho.org/), 1000+ neuron types, centrally curated inventorys of digitally reconstructed neurons and glia 
+* Human Brain .info [WS](https://www.thehumanbrain.info/), ** looks like an excellent tool, many different veiwpoints, 
 
 Parcellation schmemes - brain atlas, brain map
 * Desikan atlas, brain parcellation scheme, lacks anatomical structure detail of each parcell, 
@@ -251,12 +252,12 @@ Anatomy - brain regions
 * Cortex, Perirhinal, [WP](https://en.wikipedia.org/wiki/Perirhinal_cortex)
 * Cortex, Sensory, [WP](https://en.wikipedia.org/wiki/Sensory_cortex), all cortecies related to sensatioin, including: S1, S2, visual cortex, auditory cortex, gustatory cortex, somatosensory association cortex, 
 * Cortex, Sensory, Primary sensory areas, [WP](https://en.wikipedia.org/wiki/Primary_sensory_areas)
-* Cortex, Sensory, Somatosensory, primary, S1, SI, [WP](https://en.wikipedia.org/wiki/Primary_somatosensory_cortex), touch, pressure, vibration, Broadman Area 3, 1, 2, BA1, BA2, BA3 (3a, 3b), 
+* Cortex, Sensory, Somatosensory, primary, S1, SI, [WP](https://en.wikipedia.org/wiki/Primary_somatosensory_cortex), touch, pressure, vibration, Broadmann area 3, 1, 2, BA1, BA2, BA3 (3a, 3b), 
 * Cortex, Sensory, Somatosensory, secondary, S2, SII, WP, Broadman Area  
 * Cortex, Sensory, auditory, AC, primary, PAC, hearing
 * Cortex, Sensory, olfactory, OC, primary, POC, smell, 
 * Cortex, Sensory, gustatory, GC, primary, PGC, taste
-* Cortex, Sensory, visual, VC, primary, PVC, V1, sight, 
+* Cortex, Sensory, visual, VC, primary, PVC, V1, striate cortex, sight, Broadmann area 17, BA17
 * ...
 
 Anatomy - neurons
