@@ -248,6 +248,7 @@ Anatomy - nervous system
 * Anotomical terminology, [WP](https://en.wikipedia.org/wiki/Anatomical_terminology)
 * Anotomical terms of neuroanatomy [WP](https://en.wikipedia.org/wiki/Anatomical_terms_of_neuroanatomy)
 * Neuroanatomy, 
+* Receptive field, [WP](https://en.wikipedia.org/wiki/Receptive_field), 
 * Topographic map, [WP](https://en.wikipedia.org/wiki/Topographic_map_(neuroanatomy)), end to end system map, input to throughput, PNS to CNS, sensory receptor points mapped to sensory processing points, input neurons to process neurons, found in all sensory systems and most motor systems, e.g. epithelial surface neurons to cortical brain neurons, e.g. effoctor system (musculature) to (CNS like) cortical brain neurons, 
 * Retinotopic map, vision, bordering pionts on the retina to bordering points in lateral geniculate nucleus of the thalamus and in primary visual cortex, similar occular dominance maps and coccular orientation maps, 
 * Somatotopic map, touch, somatosensory homunculus, 
@@ -260,7 +261,7 @@ Anatomy - brain regions
 * Cortex, sensory, [WP](https://en.wikipedia.org/wiki/Sensory_cortex), all cortecies related to sensatioin, including: S1, S2, visual cortex, auditory cortex, gustatory cortex, somatosensory association cortex, 
 * Cortex, sensory, Primary sensory areas, [WP](https://en.wikipedia.org/wiki/Primary_sensory_areas)
 * Cortex, sensory, somatosensory, primary, S1, SI, [WP](https://en.wikipedia.org/wiki/Primary_somatosensory_cortex), touch, pressure, vibration, Broadmann area 3, 1, 2, BA1, BA2, BA3 (3a, 3b), 
-* Cortex, sensory, somatosensory, secondary, S2, SII, WP, Broadman Area  
+* Cortex, sensory, somatosensory, secondary, S2, SII, WP, parts of Broadman area BA30, BA43, 
 * Cortex, sensory, auditory, , primary, , hearing
 * Cortex, sensory, gustatory, GC, primary, , taste
 * Cortex, sensory, olfactory, , primary, POC, smell, 
