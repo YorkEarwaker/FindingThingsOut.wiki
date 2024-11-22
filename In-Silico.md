@@ -9,7 +9,7 @@
 * <todo: the number of cells, and different types, in the periferal nervous system PNS, everything else; somatic nervous system SNS, autonomic nervous system ANS, >
 
 ## Structure Layers - bands, groups
-* isocortex/neocortex/homogenetic cortex, attention, momory, language, thought, telencephalon, most recently eveolved parts of brain, six layers, ~90% cerebral cortex, <todo: layers II-VI>
+* isocortex/neocortex/homogenetic cortex, attention, momory, language, thought, telencephalon, most recently eveolved parts of brain, six layers, ~90% cerebral cortex, 20%-30% interneuron, most others 70%-80% pyriamidal, other neurons in smaller quantities, <todo: layers II-VI>
 * allocortex/paleocortex/heterogenetic cortex, sensory processing, emotion regulation, memory consolidation, archipallium, older parts of brain, 3 or 4 layers, ~10% cerebral cortex, <todo: layers I-IV>
 * connectome <todo: description>
 
@@ -242,6 +242,7 @@ Classification, data dictionaries, taxonomies, ontologies,
 * Cell Anotation Schema CAS [GH](https://github.com/cellannotation/cell-annotation-schema) BICAN, Human Cell Atlas, data & metadata cell taxonomies, 
 * SC FAIR org, [WS](https://sc-fair.org/),  Single-cell genomics
 * Cell Ontology CL, [GH](https://cell-ontology.github.io/), [WS](https://obofoundry.org/ontology/cl), OBOFoundry, 
+* Petilla terminology, nomencalture proposed for GABAgeric cortical interneurons, <todo: what came of this? still in use? >
 * ...
 
 Systems Biology - nervous system 
@@ -313,7 +314,7 @@ Anatomy - neurons
 * Neuron, Sensory, CNS, Aδ-fibers, myelinated, thicker than C-fibers, 
 * Neuron, Sensory, PNS, C-fibers, unmyelinated so slower conduction velocity, transmit sensory modalities of; pain, temperature, mechanical stimulation like vibration and pressure, affected by inflammatory mediators and neurotransmitters, implicated in pain conditions like neuropathic, fibromyalgia, migraine.
 * Neuron, Sensory, CNS, magnetoceptor, magnetism, brain neurons, 
-* Interneuron, CNS, exclusively CNS, a neuron that connects other neurons, central nodes of neural circuits, not motor neurons, not sensory neurons, 
+* Interneuron, CNS, exclusively CNS, primarily inhibitory, GABA, glycine, also exitatory, glutamate, a neuron that connects other neurons, central nodes of neural circuits, not motor neurons, not sensory neurons, 20%-30% of neocortex (isocortex),  
 * Interneuron, Spinal chord, CNS, 
 * Interneuron, Cortex, CNS, 
 * Interneuron, Cerebellum, CNS, 
