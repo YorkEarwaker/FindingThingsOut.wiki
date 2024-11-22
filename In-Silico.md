@@ -244,7 +244,8 @@ Classification, data dictionaries, taxonomies, ontologies,
 * Cell Ontology CL, [GH](https://cell-ontology.github.io/), [WS](https://obofoundry.org/ontology/cl), OBOFoundry, 
 * ...
 
-Systems Biology - nervous system <todo: nervous system specific concerns, f/m sex specific concerns, >
+Systems Biology - nervous system 
+<todo: nervous system specific concerns, f/m sex specific concerns, species evolution brain structures networks cells molecules, individual development lifecycle,>
 genomics,
 transcriptomics,
 proteomics,
