@@ -313,7 +313,8 @@ Anatomy - neurons
 * Neuron, Sensory, CNS, Aδ-fibers, myelinated, thicker than C-fibers, 
 * Neuron, Sensory, PNS, C-fibers, unmyelinated so slower conduction velocity, transmit sensory modalities of; pain, temperature, mechanical stimulation like vibration and pressure, affected by inflammatory mediators and neurotransmitters, implicated in pain conditions like neuropathic, fibromyalgia, migraine.
 * Neuron, Sensory, CNS, magnetoceptor, magnetism, brain neurons, 
-* Interneuron, <todo: placeholder, more research, > a neuron that connects other neurons, central nodes of neural circuits, not motor neurons, not sensory neurons, 
+* Interneuron, Spine, CNS, exclusively CNS, a neuron that connects other neurons, central nodes of neural circuits, not motor neurons, not sensory neurons, 
+* Interneuron, <todo: others?, more research, >, CNS, ??
 
 Ion Channels
 * Channel, Chloride, [WP](https://en.wikipedia.org/wiki/Chloride_channel)
