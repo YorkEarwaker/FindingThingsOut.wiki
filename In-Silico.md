@@ -270,6 +270,11 @@ Anatomy - nervous system
 * Retinotopic map, vision, bordering pionts on the retina to bordering points in lateral geniculate nucleus of the thalamus and in primary visual cortex, similar occular dominance maps and coccular orientation maps, 
 * Somatotopic map, touch, somatosensory homunculus, 
 * Tonotopic map, sound, different pitches are processed in adjacent points in the primary auditory cortex 
+* Neural circuit, interneuron assoiations, functional group of neurons with inter group synaptic connections, functionallay specific, 
+* Neural network, biological, interneuron assoiations,
+* Neural network, connectome, interneuron assoiations,
+* Neural network, large scale, interneuron assoiations, interconnected set of neural cricuits, 
+* Neural pathway, interneuron assoiations, connection of dicretete nervous systems part things of nervous system whole things, 
 
 Anatomy - brain regions
 * List of regions of the brain, [WP](https://en.wikipedia.org/wiki/List_of_regions_in_the_human_brain)
