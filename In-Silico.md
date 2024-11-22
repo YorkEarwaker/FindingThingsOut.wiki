@@ -244,6 +244,21 @@ Classification, data dictionaries, taxonomies, ontologies,
 * Cell Ontology CL, [GH](https://cell-ontology.github.io/), [WS](https://obofoundry.org/ontology/cl), OBOFoundry, 
 * ...
 
+Systems Biology - nervous system <todo: nervous system specific concerns, f/m sex specific concerns, >
+genomics,
+transcriptomics,
+proteomics,
+metabolomics,
+energy metabolism,
+cellular processes,
+molecular interactions,
+protien structure and function,
+protein process, glycolysis, 
+protein process, citric acid cycle,, 
+protein process, oxidative phosphorylation,
+protein process, protein folding,
+protein processpost tranlational modification
+
 Anatomy - nervous system
 * Anotomical terminology, [WP](https://en.wikipedia.org/wiki/Anatomical_terminology)
 * Anotomical terms of neuroanatomy [WP](https://en.wikipedia.org/wiki/Anatomical_terms_of_neuroanatomy)
