@@ -261,6 +261,10 @@ protein process, oxidative phosphorylation,
 protein process, protein folding,
 protein processpost tranlational modification
 
+Anatomy - memory
+* Long term synaptic plasticity, likely memory substrait 
+* Neurexin, synaptic protein, axon synaptic coupling to neuron dentrite or soma <or node of ranvier?>, 
+
 Anatomy - nervous system
 * Anotomical terminology, [WP](https://en.wikipedia.org/wiki/Anatomical_terminology)
 * Anotomical terms of neuroanatomy [WP](https://en.wikipedia.org/wiki/Anatomical_terms_of_neuroanatomy)
