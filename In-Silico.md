@@ -213,7 +213,7 @@ Papers
 * Cranial nerves XIII and XIV: nerves in the shadows. 13 March 2013, Bordoni B, Zanier E. , J Multidiscip Healthc. 2013;6:87-91. Epub 2013 Mar 13. PMID: 23516138; PMCID: PMC3601045. [DOI](https://doi.org/10.2147/JMDH.S39132) [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC3601045/)
 * Desikan-Killiany-Tourville Atlas Compatible Version of M-CRIB Neonatal Parcellated Whole Brain Atlas: The M-CRIB 2.0, 05 February 2019, Bonnie Alexander etal, Front. Neurosci., Sec. Brain Imaging Methods, Volume 13 - 2019, [DOI](https://doi.org/10.3389/fnins.2019.00034), [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC6371012/)
 * Surgically induced neuropathic pain: understanding the perioperative process, March 2013, Borsook D, Kussman BD, George E, Becerra LR, Burke DW., Ann Surg. 2013 Mar;257(3):403-12. [DOI](https://doi.org/10.1097/SLA.0b013e3182701a7b) . PMID: 23059501; PMCID: PMC3546123. [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC3546123/)
-* The binomial nature of transmitter release at the crayfish neuromuscular junction. J Physiol. 1971 Nov, Johnson EW, Wernig A., 218(3):757-67. [DOI](https://doi.org/10.1113/jphysiol.1971.sp009642) . PMID: 4332380; PMCID: PMC1331610. [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC1331610/?page=1#supplementary-material1)
+* The binomial nature of transmitter release at the crayfish neuromuscular junction. November 1971, Johnson EW, Wernig A. J Physiol. 1971 Nov;218(3):757-67. [DOI](https://doi.org/10.1113/jphysiol.1971.sp009642) . PMID: 4332380; PMCID: PMC1331610. [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC1331610/?page=1#supplementary-material1)
 
 MOOCs
 * Simulation Neuroscience, [WS](https://portal.bluebrain.epfl.ch/resources/online-learning/simulation-neuroscience/), Blue Brain Project, EPFL, 
