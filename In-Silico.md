@@ -347,6 +347,7 @@ Anatomy - synapse
 * synapse, excitatory
 * synapse, inhibitory 
 * synapse, pseudo linear
+
 Anatomy - ion channels
 * Channel, Chloride, [WP](https://en.wikipedia.org/wiki/Chloride_channel)
 * Channel, Ion Channel, [WP](https://en.wikipedia.org/wiki/Ion_channel)
