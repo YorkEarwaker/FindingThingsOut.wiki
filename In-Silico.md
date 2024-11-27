@@ -263,12 +263,12 @@ protein process, oxidative phosphorylation,
 protein process, protein folding,
 protein processpost tranlational modification
 
-Anatomy - memory
+Anatomy - memory, learning
 * Long term synaptic plasticity, likely memory substrait 
 * Long term depression, LDP 
 * Long term potentiation, LTP
 * Neurexin, synaptic protein, axon synaptic coupling to neuron dentrite or soma <or node of ranvier?>, 
-* Spike timing dependent placticity STDP, LTP, LDP, action potentials, adjust strength of connection between neurons, 
+* Spike timing dependent placticity STDP, LTP, LDP, action potentials, adjust strength of connection between neurons, Hebbian and anti Hebbian
 
 Anatomy - nervous system
 * Anotomical terminology, [WP](https://en.wikipedia.org/wiki/Anatomical_terminology)
