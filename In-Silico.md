@@ -281,6 +281,7 @@ Anatomy - nervous system
 * Neural network, connectome, interneuron assoiations,
 * Neural network, large scale, interneuron assoiations, interconnected set of neural cricuits, 
 * Neural pathway, interneuron assoiations, connection of dicretete nervous systems part things of nervous system whole things, 
+* Neural network occilation, caused by frequency dependent synaptic dynamics, complex patterns of activity with different neuron types and synaptic dynamics
 
 Anatomy - brain regions
 * List of regions of the brain, [WP](https://en.wikipedia.org/wiki/List_of_regions_in_the_human_brain)
@@ -340,12 +341,14 @@ Anatomy - synapse
 * synaptic potential, 
 * synaptic potential, EBSP, 
 * synaptic potential, neuron potential, 
+* synaptic resonance, membrane potential resonance, 
+* synaptic short term platicity, strength response adaption to input frequency, 
 * differential synaptic transmission, 
-* fequency dependent synaptic dynamics, 
+* frequency dependent synaptic dynamics, 
 * frequency dependent synaptic pasticity, 
 * probability of release, 
-* synapse, excitatory
-* synapse, inhibitory 
+* synapse, excitatory, stronger frequency dependent depression, neural circuit process ativity completion, i.e. cicuit process function not interupted? 
+* synapse, inhibitory, weaker frequency dependent depression, global network stability
 * synapse, pseudo linear
 
 Anatomy - ion channels
