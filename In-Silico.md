@@ -301,7 +301,14 @@ Anatomy - brain regions
 * List of thalamic nuclei, 
 * Thalamus, [WP](https://en.wikipedia.org/wiki/Thalamus), thalamacortical radiations, projection of nerve fibers to cerebral cortex in all directions, hub-like connection and information exchange, all parts of cerebral cortex (to date) innervate - supply nerves to - the thalamus, ~60 thalamic nuclei, 
 * Thalamus, nuclei, sensory, visual, lateral geniculate nucleus LG, LGN, 
-* 
+* <todo: reconsider allocation of items below>
+* Amygdala, emotion, in particular fear, 
+* Hippocampus, formation of moemory, declaritive factual, events episodic, spacial, 
+* Striatum, skill, habit, motor, (cerrabellum?)
+* Mamilliary bodies, retrieval of memory, declarative, episodic,
+* Extorhinal cortex, processing of and transmission of sensory input to hippocampus, parahippocampal hippocampal network, 
+* Perihinial postrihinial contecies, processing of and storage of viaual auditory input, parahippocampal and hippocampla network
+* Prefrontal cortex, short term memeory, working memeory, attention, decision making, retrieval and manipulation of stored long term memory, 
 
 Anatomy - neurons
 * Type, Glia, 
