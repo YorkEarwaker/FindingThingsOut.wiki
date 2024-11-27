@@ -265,7 +265,10 @@ protein processpost tranlational modification
 
 Anatomy - memory
 * Long term synaptic plasticity, likely memory substrait 
+* Long term depression, LDP 
+* Long term potentiation, LTP
 * Neurexin, synaptic protein, axon synaptic coupling to neuron dentrite or soma <or node of ranvier?>, 
+* Spike timing dependent placticity STDP, LTP, LDP, action potentials, adjust strength of connection between neurons, 
 
 Anatomy - nervous system
 * Anotomical terminology, [WP](https://en.wikipedia.org/wiki/Anatomical_terminology)
@@ -343,6 +346,7 @@ Anatomy - synapse
 * synaptic potential, neuron potential, 
 * synaptic resonance, membrane potential resonance, 
 * synaptic short term platicity, strength response adaption to input frequency, 
+* synaptic weighting, 
 * differential synaptic transmission, 
 * frequency dependent synaptic dynamics, 
 * frequency dependent synaptic pasticity, 
