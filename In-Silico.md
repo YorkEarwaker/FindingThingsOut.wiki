@@ -331,7 +331,23 @@ Anatomy - neurons
 * Interneuron, Cerebellum, CNS, 
 * Interneuron, Straitum, CNS, 
 
-Ion Channels
+Anatomy - synapse
+* synaptic dynamics, 
+* synaptic depression, 
+* synaptic facilitation, 
+* synaptic neurons, post
+* synaptic neurons, pre
+* synaptic potential, 
+* synaptic potential, EBSP, 
+* synaptic potential, neuron potential, 
+* differential synaptic transmission, 
+* fequency dependent synaptic dynamics, 
+* frequency dependent synaptic pasticity, 
+* probability of release, 
+* synapse, excitatory
+* synapse, inhibitory 
+* synapse, pseudo linear
+Anatomy - ion channels
 * Channel, Chloride, [WP](https://en.wikipedia.org/wiki/Chloride_channel)
 * Channel, Ion Channel, [WP](https://en.wikipedia.org/wiki/Ion_channel)
 * Channel, Mechanosensitive, [WP](https://en.wikipedia.org/wiki/Mechanosensitive_channels), 
@@ -343,4 +359,5 @@ Ion Channels
 * Potential, activation, WP, neuron exitation, 
 * Potential, membrane, WP, ion flow i/o neuron membrane, 
 * Potential, synaptic, WP, ion 
+
 
