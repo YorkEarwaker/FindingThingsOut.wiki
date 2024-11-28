@@ -20,6 +20,8 @@ Computatonal Memory Models
 
 Statistical models
 
+!! find tool chain, api chain, software chain, ontologies, hierarchies space/time, i.e. LAMP(,s) for neurosience, does a grid exist?
+
 Ontology - schema, taxonomies, data dictionaries
 * Minimal Information for Neuroscience Data Standard MINDS, [GH](https://github.com/INCF/minds-schema), [WS](https://incf.github.io/minds-schema/) schema, INCF, 
 * Open Archives Initiative [WS](https://www.openarchives.org/pmh/), 
@@ -50,12 +52,13 @@ Differential computing
 * SpiNNcloud Systems, [WS](https://spinncloud.com/)
 * SpiNNcloud Platform, based on SpiNNaker 2 (BIMPA), ~circa 10 million neurons simulation, 
 
-Lib <todo: find tool chain, api chain, software chain, hierarchies space/time, i.e. LAMP for neurosience, >
+Lib <todo: what is LAMP equivalent tool sets for neurosience. >
 * PyNN, 'pine', [GH](https://github.com/NeuralEnsemble/PyNN), lib, Python, various NN types, multiple simulator support, neuromorphic hardware system support, connection-set algebra, 
 * NineML, lib, connection-set algebra, 
 * Connection-Set Algebra, CSA, Python, INCF [GH](https://github.com/INCF/csa), lib, 
 * Connection-Set Algebra, CSA, Haskell, [WS](https://hackage.haskell.org/package/csa), lib, 
 * Voxel Brain API, for brain atlas creation, and neural circuits, relation to PyNN or similar? use by PyNN?
+* FiftyOne Brain, 
 
 Simulator
 * NEST, C++, SNN, simulator, stand alone, command line interface, 
