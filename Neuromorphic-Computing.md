@@ -28,8 +28,11 @@ Ontology - schema, taxonomies, data dictionaries
 Database
 * CKAN [WS](https://ckan.org/) data management system, open source, open knowledge foundation
 
-Software
+Software - anatomy
 * Hippocampome.org ?
+
+Software - datamining
+* Bluima, [GH](https://github.com/BlueBrain/bluima), NLP for neuroscience, Bule Brain project, document parsing, science papers, 
 
 Hardware
 * Field Programmable Gate Arrays FPGA 
@@ -77,7 +80,9 @@ Edu
 * Tensor network theory
 
 Datamining
-* Named entity recognition, 
+* Extractors
+* Named entity recognition NER,  
+* Connectivity satement, formalisation? relation to SPO in RDF?
 
 Mathematics 
 * Connection-Set Algebra, CSA, [WD](https://www.wikidata.org/wiki/Q46074090) 2011, [WD](https://www.wikidata.org/wiki/Q31052359) 2012, [DOI](https://doi.org/10.1007/s12021-012-9146-1) july 2012, info, implementations in Python, C++, other, [PDF](https://neuralensemble.org/media/slides/Djurfeldt_CSA_CodeJam5.pdf), info, Mikael Djurfeldt, INCF/KTH, neuralensemble, presentation - slide deck
