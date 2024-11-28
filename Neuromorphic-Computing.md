@@ -21,7 +21,7 @@ Computatonal Memory Models
 Statistical models
 
 Ontology - schema, taxonomies, data dictionaries
-* MINDS, [GH](https://github.com/INCF/minds-schema), [WS](https://incf.github.io/minds-schema/) schema, INCF, 
+* Minimal Information for Neuroscience Data Standard MINDS, [GH](https://github.com/INCF/minds-schema), [WS](https://incf.github.io/minds-schema/) schema, INCF, 
 * <todo: get other realted things from in silico>
 
 Software
