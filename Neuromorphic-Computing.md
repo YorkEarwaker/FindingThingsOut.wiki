@@ -31,8 +31,10 @@ Database
 Software - anatomy
 * Hippocampome.org ?
 
-Software - datamining
-* Bluima, [GH](https://github.com/BlueBrain/bluima), NLP for neuroscience, Bule Brain project, document parsing, science papers, 
+Software - blue brain project
+* Blue Brain Project [GH](https://github.com/BlueBrain)
+* Bluima, [GH](https://github.com/BlueBrain/bluima), NLP for neuroscience, Blue Brain project, document parsing, science papers, 
+* NeuroCurator, Blue Brain project, <todo: find it, was it deleted? renamed? refactored? >
 
 Hardware
 * Field Programmable Gate Arrays FPGA 
