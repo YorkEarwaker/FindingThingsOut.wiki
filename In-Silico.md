@@ -215,6 +215,7 @@ Papers
 * Surgically induced neuropathic pain: understanding the perioperative process, March 2013, Borsook D, Kussman BD, George E, Becerra LR, Burke DW., Ann Surg. 2013 Mar;257(3):403-12. [DOI](https://doi.org/10.1097/SLA.0b013e3182701a7b) . PMID: 23059501; PMCID: PMC3546123. [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC3546123/)
 * The binomial nature of transmitter release at the crayfish neuromuscular junction. November 1971, Johnson EW, Wernig A. J Physiol. 1971 Nov;218(3):757-67. [DOI](https://doi.org/10.1113/jphysiol.1971.sp009642) . PMID: 4332380; PMCID: PMC1331610. [WS](https://pmc.ncbi.nlm.nih.gov/articles/PMC1331610/?page=1#supplementary-material1)
 * Active propagation of somatic action potentials into neocortical pyramidal cell dendrites., 6 January 1994, Stuart, G., Sakmann, B. , Nature 367, 69–72 (1994). [DOI](https://doi.org/10.1038/367069a0), [WS](https://www.nature.com/articles/367069a0)
+* The Connection-set Algebra—A Novel Formalism for the Representation of Connectivity Structure in Neuronal Network Models. July 2012, Djurfeldt, M., Neuroinform 10, 287–304 (2012). [DOI](https://doi.org/10.1007/s12021-012-9146-1), [WS](https://link.springer.com/article/10.1007/s12021-012-9146-1)
 
 MOOCs
 * Simulation Neuroscience, [WS](https://portal.bluebrain.epfl.ch/resources/online-learning/simulation-neuroscience/), Blue Brain Project, EPFL, 
