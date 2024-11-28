@@ -40,6 +40,8 @@ Differential computing
 Lib
 * PyNN, 'pine', [GH](https://github.com/NeuralEnsemble/PyNN), lib, Python, various NN types, multiple simulator support, neuromorphic hardware system support, connection-set algebra, 
 * NineML, lib, connection-set algebra, 
+* Connection-Set Algebra, CSA, Python, INCF [GH](https://github.com/INCF/csa), lib, 
+* Connection-Set Algebra, CSA, Haskell, [WS](https://hackage.haskell.org/package/csa), lib, 
 
 Simulator
 * NEST, C++, SNN, simulator, stand alone, command line interface, 
@@ -67,7 +69,4 @@ Edu
 * Tensor network theory
 
 Mathematics 
-* Connection-Set Algebra, CSA, [WD](https://www.wikidata.org/wiki/Q46074090) 2011, [WD](https://www.wikidata.org/wiki/Q31052359) 2012, [DOI](https://doi.org/10.1007/s12021-012-9146-1) july 2012, info, implementations in Python, C++, other
-* Connection-Set Algebra, CSA, Python, INCF [GH](https://github.com/INCF/csa), lib, 
-* Connection-Set Algebra, CSA, Haskell, [WS](https://hackage.haskell.org/package/csa), lib, 
-* Connection-Set Algebra, CSA, [PDF](https://neuralensemble.org/media/slides/Djurfeldt_CSA_CodeJam5.pdf), info, Mikael Djurfeldt, INCF/KTH, neuralensemble, presentation - slide deck
+* Connection-Set Algebra, CSA, [WD](https://www.wikidata.org/wiki/Q46074090) 2011, [WD](https://www.wikidata.org/wiki/Q31052359) 2012, [DOI](https://doi.org/10.1007/s12021-012-9146-1) july 2012, info, implementations in Python, C++, other, [PDF](https://neuralensemble.org/media/slides/Djurfeldt_CSA_CodeJam5.pdf), info, Mikael Djurfeldt, INCF/KTH, neuralensemble, presentation - slide deck
