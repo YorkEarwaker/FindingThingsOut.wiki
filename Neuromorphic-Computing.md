@@ -55,7 +55,7 @@ Org
 
 Gov
 * Human Brain Project HBP
-* EBRAINS (European Brain Research Arm for Innovation, Networking, and Science), successor to HBP
+* EBRAINS (European Brain Research Arm for Innovation, Networking, and Science), [WS](https://www.ebrains.eu/), successor to HBP
 
 Edu
 * Neurogrid - Stanford
