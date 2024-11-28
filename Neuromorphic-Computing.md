@@ -76,5 +76,8 @@ Edu
 * SMIRN, memory model?
 * Tensor network theory
 
+Datamining
+* Named entity recognition, 
+
 Mathematics 
 * Connection-Set Algebra, CSA, [WD](https://www.wikidata.org/wiki/Q46074090) 2011, [WD](https://www.wikidata.org/wiki/Q31052359) 2012, [DOI](https://doi.org/10.1007/s12021-012-9146-1) july 2012, info, implementations in Python, C++, other, [PDF](https://neuralensemble.org/media/slides/Djurfeldt_CSA_CodeJam5.pdf), info, Mikael Djurfeldt, INCF/KTH, neuralensemble, presentation - slide deck
