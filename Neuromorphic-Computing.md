@@ -22,7 +22,11 @@ Statistical models
 
 Ontology - schema, taxonomies, data dictionaries
 * Minimal Information for Neuroscience Data Standard MINDS, [GH](https://github.com/INCF/minds-schema), [WS](https://incf.github.io/minds-schema/) schema, INCF, 
+* Open Archives Initiative [WS](https://www.openarchives.org/pmh/), 
 * <todo: get other realted things from in silico>
+
+Database
+* CKAN [WS](https://ckan.org/) data management system, open source, open knowledge foundation
 
 Software
 * Hippocampome.org ?
