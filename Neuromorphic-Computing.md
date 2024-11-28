@@ -52,13 +52,15 @@ Differential computing
 * SpiNNcloud Systems, [WS](https://spinncloud.com/)
 * SpiNNcloud Platform, based on SpiNNaker 2 (BIMPA), ~circa 10 million neurons simulation, 
 
-Lib <todo: what is LAMP equivalent tool sets for neurosience. >
+Lib - neural networks, circuits, layer columns, <todo: what is LAMP equivalent tool sets for neurosience. >
 * PyNN, 'pine', [GH](https://github.com/NeuralEnsemble/PyNN), lib, Python, various NN types, multiple simulator support, neuromorphic hardware system support, connection-set algebra, 
 * NineML, lib, connection-set algebra, 
 * Connection-Set Algebra, CSA, Python, INCF [GH](https://github.com/INCF/csa), lib, 
 * Connection-Set Algebra, CSA, Haskell, [WS](https://hackage.haskell.org/package/csa), lib, 
-* Voxel Brain API, for brain atlas creation, and neural circuits, relation to PyNN or similar? use by PyNN?
-* FiftyOne Brain, 
+
+Lib - anatomy, imaging <todo: relation to PyNN or similar? use by PyNN?>
+* Voxel Brain API, for brain atlas creation, and neural circuits, Python, data formats; NRRD, JSON, CSV, . Algo; DARTEL, VBM
+* FiftyOne Brain, large scale brain dataset analysis
 
 Simulator
 * NEST, C++, SNN, simulator, stand alone, command line interface, 
