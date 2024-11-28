@@ -36,7 +36,7 @@ Software - anatomy
 Software - blue brain project
 * Blue Brain Project [GH](https://github.com/BlueBrain)
 * Bluima, [GH](https://github.com/BlueBrain/bluima), NLP for neuroscience, Blue Brain project, document parsing, science papers, 
-* NeuroCurator, Blue Brain project, <todo: find it, was it deleted? renamed? refactored? >
+* NeuroCurator, literature anotation, code data values from literature, Blue Brain project, <todo: find it, was it deleted? renamed? refactored? >
 
 Hardware
 * Field Programmable Gate Arrays FPGA 
