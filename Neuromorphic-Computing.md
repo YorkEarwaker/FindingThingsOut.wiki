@@ -20,6 +20,10 @@ Computatonal Memory Models
 
 Statistical models
 
+Ontology - schema, taxonomies, data dictionaries
+* MINDS, [GH](https://incf.github.io/minds-schema/) schema, INCF, 
+* <todo: get other realted things from in silico>
+
 Software
 * Hippocampome.org ?
 
