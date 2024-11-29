@@ -34,7 +34,6 @@ Which might go to wider concerns of policy issues re production of or quality of
  
 So while while many studies might address the same brain region the focus of the study is likely as or more important to consider. 
 
-
 Yes. Depends on the objective of the text mining exercise. That is what is text mining activity for? 
 
 Macro. A board wide assessment of the entire literature can be useful for creating a large sample set for the entire neurological field. It would also serve to show ontological wormhole links to related domains. It might be used also as a means to assess compliance with standards in nomenclature or design of experiments and so on. Quality issues.
@@ -72,15 +71,11 @@ As well as technology SoS viewpoints of technology stacks for each of the biolog
 
 Further a FINOS Linux Foundation type initiative for open source projects in the neuroinformatics domain.
 
----
-
 Support for foreign languages is a language translation issue. It is not a core text mining issue. Although they are related in regards to data governance and origination and ownership and so on. Also to natural language processing NLP applications. And related issues.
 
 Translation is an important topic of concern. To keep it simple and don’t repeat yourself are two important IT principles.  The language translation and text mining topics of concern should be kept quite separate. 
 
 The data management pipeline inclusive text mining and text language translation be different activities in the pipeline process.
-
----
 
 Syntax (morphemes, word order, phrases, sentences, grammatical rules, … ) and semantics (meaning) are different things to consider.  The meaning part must be objectively agreed. Which is why common ontology standards and the like are so important. 
 
@@ -93,7 +88,6 @@ And quality control is very important to maintain credibility. A lack of quality
 The greater the complexity the more likelihood of entropy affecting the system at some point. And the entropy not being spotted down stream due to high degrees of specialism at each point of activity. An information corruption cascade affect. 
 
 Relying on straight through processing STP with ChatGPT with no oversight or validation would be highly likely to lead to information corruption. STP with ChatGPT would likely be a guaranteed recipe for failure. 
----
 
 The erosion of trust in science and the scientific community must be robustly tackled. Successfully overcoming the difficulties of global warming alone require it.
 
@@ -118,6 +112,7 @@ The fight against fake-paper factories that churn out sham science
 Some publishers say they are battling industrialized cheating. A Nature analysis examines the ‘paper mill’ problem — and how editors are trying to cope.
 By Holly Else & Richard Van Noorden
 https://www.nature.com/articles/d41586-021-00733-5
+
 
 ## Technology Stacks
 
