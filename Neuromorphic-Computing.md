@@ -50,10 +50,7 @@ Good project and programme management and architecture governance should help ke
 
 Subject project wikis and project documentation outputs to similar text mining for IT governance and compliance and continuos improvement. Meta architecture of meta studies. How to improve the state of the art for neuroinformatics, other related science disciplines, state of the art in general, and so on. But this wider effort is also a funding issue so depending of funding project pipelines may be considered second order by an organisation. Which would be a missed opportunity.
 
-<todo: post re text mining>
-System of system SoS viewpoints. 
-
-Start with the meta architecture standard;
+System of system SoS viewpoints. Start with the meta architecture standard;
 
 Systems and software engineering — Architecture description
 ISO/IEC/IEEE 42010
@@ -99,7 +96,7 @@ Science is already facing reputational challenge from many quarters which seek t
 
 It is not beyond the bounds of reason to suppose that some bad actors might want to use Big Tech NLP for bad purposes. Like discrediting science by flooding science journals with ‘credible’ looking ‘paper mill’ papers. 
 
-This was exposed year ago by Alan Sokal in the infamous Sokol affair in 1996. And many others besides. See also includes many other similar haox papers and problems. 
+This was exposed years ago by Alan Sokal in the infamous Sokol affair in 1996. And many others besides. See also includes many other similar hoax papers and problems. 
 https://en.wikipedia.org/wiki/Sokal_affair
 
 The postmodern generator was a programme created for making academese. 
