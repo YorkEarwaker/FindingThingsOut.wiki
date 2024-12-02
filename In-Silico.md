@@ -4,6 +4,7 @@
 * Human brain has circa ~86 billion neuron cells +- 8 billion. 
 * The human CNS has circa ~360/860? billion glia cells +- 36/86? billion. 80%-90%? of all cells in CNS. <todo: confirm actual numbers>
 * Average spinal motor neuron, with meso aboration of dendritic tree, recieves 10,000 axonal contacts, 8,000 on dendrites, 2,000 on soma.
+* Vagus nerve, cranial nerve ten CNX, contains ~200k fibers, left vagus nerve ~100k fibers, right vagus nerve ~100k fibers, sensory and motor, 
 * Ion channel transmembrane pore rate of ion transport are 10^6 ions per second or greater.
 * <todo: the number of cells, and different types, in the central nervous system CNS, brain and spinal cord?>
 * <todo: the number of cells, and different types, in the periferal nervous system PNS, everything else; somatic nervous system SNS, autonomic nervous system ANS, >
@@ -324,10 +325,11 @@ Anatomy - neurons
 * Neuron, Sensory, PNS, thermoceptor, temperature, 
 * Neuron, Sensory, PNS, nociceptor, temperature, pain
 * Neuron, Sensory, PNS? dorsal root ganglion, periferal, 
-* Neuron, Sensory, PNS, terminal nerve, cranial nerve zero CN 0, [WP](https://en.wikipedia.org/wiki/Terminal_nerve) reproduction? mate selection? sex pheromones, no direct connection to olfactory bulb. Link to Kallmann syndrome, 
+* Neuron, Sensory, PNS, terminal nerve, cranial nerve zero CN 0, CN0, [WP](https://en.wikipedia.org/wiki/Terminal_nerve) reproduction? mate selection? sex pheromones, no direct connection to olfactory bulb. Link to Kallmann syndrome, 
 * Neuron, Sensory, PNS, olfactory nerve, cranial nerve one CN 1, most ancient of the senses, the olfactory epithelium protective layer of cells also has 347 different types of sensory neurons, 
-* Neuron, Sensory, PNS, optic nerve, cranial nerve zero CN 2, CN2, II CNII
-* Neuron, Sensory, PNS, trigeminal nerve, cranial nerve five CN 5, CN5, V CNV, 
+* Neuron, Sensory, PNS?, optic nerve, cranial nerve two CN 2, CN2, II CNII, 
+* Neuron, Sensory, PNS?, trigeminal nerve, cranial nerve five CN 5, CN5, V CNV, 
+* Neuron, Sensory, ANS, vagus nerve, cranial nerve ten CN 10, CN10, X CNX, [WP](https://en.wikipedia.org/wiki/Vagus_nerve), parasympathetic nervous system, heart, lungs, digestive tract, 
 * Neuron, Sensory, PNS, cone cell, [WP](https://en.wikipedia.org/wiki/Cone_cell), 
 * Neuron, Sensory, PNS, L cone, long wave, photon, female-specific L cone types, LA180 L cone subtype
 * Neuron, Sensory, PNS, M cone, medium wave, photon, 
