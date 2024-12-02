@@ -110,6 +110,27 @@ Some publishers say they are battling industrialized cheating. A Nature analysis
 By Holly Else & Richard Van Noorden
 https://www.nature.com/articles/d41586-021-00733-5
 
+## System of Systems viewpoints
+
+body whole/part SoS view, body environment SoS view, 
+
+* Heart brain axis, cardio vascular system
+* Gut brain axis, Gustatory system 
+* Lung brain axis, Pulmonary/respiratory system
+* Immune system brain axis, 
+* Endochrine system brain axis, 
+* Vagus nerve, 
+
+<todo: look into following if true look interesting, test validity statements, response to post in Simulation Neuroscience, Notch, MU_2410_F3YA>, 
+[WS](https://discussions.edx.org/course-v1:EPFLx+SimNeuroX+3T2021/posts/670bc6df7febe504707553db), 
+heart brain axis, 
+gut brain axis, gut bacteria producing neurotransmitters such as serotonin and GABA, effects on mood and behaviour, 
+vagus nerve, signals related to digestion and emotional states, 
+mental health considiton linked to gut health, axiety, depression, neurodegenerative diseases, 
+cognitive function affected by inflammatory responses in brain can be response to inflammation in the gut, 
+psychological activities occuring in brain directly related to digestion, 
+data simulation for curing degenerative brain disease that impact whole body, 
+
 
 ## Technology Stacks
 
