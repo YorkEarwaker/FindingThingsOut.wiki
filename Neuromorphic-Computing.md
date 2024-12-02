@@ -116,9 +116,9 @@ body whole/part SoS view, body environment SoS view,
 
 * Heart brain axis, cardio vascular system
 * Gut brain axis, Gustatory system 
-* Lung brain axis, Pulmonary/respiratory system
+* Lung brain axis, pulmonary/respiratory system
 * Immune system brain axis, 
-* Endochrine system brain axis, 
+* Hormone brain axis, endochrine system
 * Vagus nerve, 
 
 <todo: look into following if true look interesting, test validity statements, response to post in Simulation Neuroscience, Notch, MU_2410_F3YA>, 
