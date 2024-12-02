@@ -110,9 +110,9 @@ Some publishers say they are battling industrialized cheating. A Nature analysis
 By Holly Else & Richard Van Noorden
 https://www.nature.com/articles/d41586-021-00733-5
 
-## System of Systems viewpoints
+## Body whole/part viewpoints
 
-Body whole/part SoS view, body environment SoS view, body system brain axis, body organ part of a body system brain axis.
+Body system of systems SoS viewpoints, Body whole/part viewpoints, body environment SoS view, body system brain axis, body organ part of a body system brain axis. Holarchies heterarchies.
 
 From a whole body view all organs, inclusive brain, and all systms, inclusive cns/pns/ens, are parts of the whole body. Which organ malfunctions cause brain response malfunction or injury? What is the order of precedence of other organ/system malfunction/disease and affects on brain cns/pns/ens?
 
