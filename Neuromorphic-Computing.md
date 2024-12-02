@@ -112,13 +112,15 @@ https://www.nature.com/articles/d41586-021-00733-5
 
 ## System of Systems viewpoints
 
-body whole/part SoS view, body environment SoS view, 
+Body whole/part SoS view, body environment SoS view, body system brain axis, body organ part of a body system brain axis.
+
+From a whole body view all organs, inclusive brain, and all systms, inclusive cns/pns/ens, are parts of the whole body. Which organ malfunctions cause brain response malfunction or injury? What is the order of precedence of other organ/system malfunction/disease and affects on brain cns/pns/ens?
 
 * Heart brain axis, cardio vascular system
-* Gut brain axis, Gustatory system 
+* Gut brain axis, gustatory system, ens, 
 * Lung brain axis, pulmonary/respiratory system
-* Immune system brain axis, 
-* Hormone brain axis, endochrine system
+* Lymph node brain axis, adaptive immune system
+* Hormone brain axis, endochrine system, pituitary gland, gonads, 
 * Vagus nerve, 
 
 <todo: look into following if true look interesting, test validity statements, response to post in Simulation Neuroscience, Notch, MU_2410_F3YA>, 
