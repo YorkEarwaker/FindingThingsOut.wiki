@@ -120,8 +120,9 @@ From a whole body view all organs, inclusive brain, and all systms, inclusive cn
 * Gut brain axis, gustatory system, ens, 
 * Lung brain axis, pulmonary/respiratory system
 * Lymph node brain axis, adaptive immune system
-* Hormone brain axis, endochrine system, pituitary gland, gonads, 
-* Vagus nerve, 
+* Hormone brain axis, endochrine system, pineal gland, pituitary gland, thyroid gland, thymus, pancreas, adrenal gland, gonad (ovary, testis), 
+* Vagus nerve, <todo: group otherwise?>
+* others to list
 
 <todo: look into following if true look interesting, test validity statements, response to post in Simulation Neuroscience, Notch, MU_2410_F3YA>, 
 [WS](https://discussions.edx.org/course-v1:EPFLx+SimNeuroX+3T2021/posts/670bc6df7febe504707553db), 
