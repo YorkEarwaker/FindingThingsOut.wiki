@@ -354,7 +354,7 @@ Anatomy - synapse
 * synaptic bouton, single, SSB, single synaptic bouton, 
 * synaptic bouton, multi, MSB, multi synaptic bouton, network synchronization, multicast, 
 * synaptic cleft, active zone, area between presynaptic bouton and postsynaptic density, 
-* synaptic membrane, gene ontology browser [WS](https://www.informatics.jax.org/vocab/gene_ontology/GO:0097060), junction between a nerve fiber of one neuron with the a second neuron or a muscle fibre of a glial cell.
+* synaptic membrane, gene ontology browser [WS](https://www.informatics.jax.org/vocab/gene_ontology/GO:0097060), junction between a nerve fiber of one neuron with the a second neuron or a muscle fibre or a glial cell.
 * synaptic, postsynaptic density, [WP](https://en.wikipedia.org/wiki/Postsynaptic_density), PSD, postsynaptic terminal, location of synaptic cleft, on dendrite or soma, response side of signal, receive, 
 * synaptic dynamics, 
 * synaptic depression, 
