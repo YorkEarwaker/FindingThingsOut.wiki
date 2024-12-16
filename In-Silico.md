@@ -96,9 +96,9 @@ The combination of different channels with different kinetics are the mechanism 
 
 <todo: tidy up this section>
 
-The entire worlds data as one enormous federated distributed data lake. Heterogenous data from domains of discourse from many disicplines and acquired via different protocols. Different protocols as, domain or dicipline or group or organisation or individual, rules of practice and communication that is process and methodology. With related issues of communication to overcome the intersubjectivity problem.
+The entire worlds data as one enormous federated distributed data lake. Heterogenous data from domains of discourse from many disicplines and acquired via different protocols. Different protocols as, domain or dicipline or group or organisation or individual, rules of practice and communication that is process and methodology. With related issues of communication to overcome the intersubjectivity problem before durring and after scientific process. 
 
-Agree. This a systems of systems issue. And an environmental and developmental pathway issue too. So a whole life cycle issue. And related reproductive and evolutionary one. Within the wider context of genetics inheritance and autosomal DNA and y chromosome DNA and mitochondrial DNA. For an individual epigenetic changes and resultant phenotypic traits with environmental effects on gene expression.
+This a systems of systems issue. And an environmental and developmental pathway issue too. So a whole life cycle issue. And related reproductive and evolutionary one. Within the wider context of genetics inheritance and autosomal DNA and y chromosome DNA and mitochondrial DNA. For an individual epigenetic changes and resultant phenotypic traits with environmental effects on gene expression.
 
 There is a requirement in the scientific method to keep the subjective out of things entirely as much as is practicably possible within the constraints of being human and prone to error. So there is absolutely an entirely objective viewpoint of a healthy brain and a diseased brain. Damage to brain inclusive; ingestion of substances that damage brain, disruption or interruption of metabolic pathways in the CNS and brain or other of the bodies systems that affect the brain/mind, lesions to brain, viral infection, fungal infection, bacterial infection, life cycle and age related degeneration entropy, and so on.
 
@@ -108,7 +108,7 @@ This should not also be confused with psychological states. Or better brain/mind
 
 So there is very much a distinction to be made between a healthy brain/mind and an unhealthy brain/mind. Some of which might be brain/mind organ function specific delta from healthy brain/mind and exhibited behaviourally for example. 
 
-Yes. If this is this a question in relation to publication bias. Also if in relation to the replication crisis.
+If this is this a question in relation to publication bias. Also if in relation to the replication crisis. Before experimental design input, durring experimental protocol throughput, after experimental capture output.
 
 Complex adaptive systems and emergent properties. Which includes an evolutionary perspective. Evolutionary in actuality as in human evolution. The development of the Forkhead box P2 FOXP2 gene and proteins for example and its relation to the development of speech and language and learning and memory. The FOXP2 gene in its earliest manifestation, in geological time scales, which can be traced to the development of fish to the Paleozoic Era and the Devonian period or further back to Cambrian period. 
 
