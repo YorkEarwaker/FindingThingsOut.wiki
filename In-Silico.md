@@ -350,7 +350,7 @@ Anatomy - neurons
 * Interneuron, Straitum, CNS, 
 
 Anatomy - synapse
-* synaptic bouton, [WP](https://en.wikipedia.org/wiki/Axon_terminal), presynaptic terminal, axon terminal, terminal bouton, end feet, en passant boutons, terminal bulbs, bouton terminaux, location of synaptic cleft, interneuron communication, network connection point, request side of signal, send, 
+* synaptic bouton, [WP](https://en.wikipedia.org/wiki/Axon_terminal), presynaptic terminal, axon terminal, terminal bouton, end feet, en passant boutons, terminal bulbs, bouton terminaux, location of synaptic cleft, interneuron communication, network connection point, request side of signal, transmit, send, 
 * synaptic bouton, single, SSB, single synaptic bouton, 
 * synaptic bouton, multi, MSB, multi synaptic bouton, network synchronization, multicast, 
 * synaptic cleft, active zone, area between presynaptic bouton and postsynaptic density, 
