@@ -244,6 +244,8 @@ Parcellation schmemes - brain atlas, brain map
 * Yeo atlas
 
 Classification, data dictionaries, taxonomies, ontologies, 
+* Alliance of Genome Resources, [WS](https://www.alliancegenome.org/), human comparative genomics
+* Global Biodata Coallition, [WS](https://globalbiodata.org/), 
 * Cell Taxonomies [WS](https://portal.brain-map.org/cell-types/classes), Allan Brain Map, Allan Institue, 
 * Cell Anotation Schema CAS [GH](https://github.com/cellannotation/cell-annotation-schema) BICAN, Human Cell Atlas, data & metadata cell taxonomies, 
 * SC FAIR org, [WS](https://sc-fair.org/),  Single-cell genomics
@@ -352,6 +354,7 @@ Anatomy - synapse
 * synaptic bouton, single, SSB, single synaptic bouton, 
 * synaptic bouton, multi, MSB, multi synaptic bouton, network synchronization, multicast, 
 * synaptic cleft, active zone, area between presynaptic bouton and postsynaptic density, 
+* synaptic membrane, gene ontology browser [WS](https://www.informatics.jax.org/vocab/gene_ontology/GO:0097060), junction between a nerve fiber of one neuron with the a second neuron or a muscle fibre of a glial cell.
 * synaptic, postsynaptic density, [WP](https://en.wikipedia.org/wiki/Postsynaptic_density), PSD, postsynaptic terminal, location of synaptic cleft, on dendrite or soma, response side of signal, receive, 
 * synaptic dynamics, 
 * synaptic depression, 
