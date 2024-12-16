@@ -219,7 +219,7 @@ Papers
 * The Connection-set Algebra—A Novel Formalism for the Representation of Connectivity Structure in Neuronal Network Models. July 2012, Djurfeldt, M., Neuroinform 10, 287–304 (2012). [DOI](https://doi.org/10.1007/s12021-012-9146-1), [WS](https://link.springer.com/article/10.1007/s12021-012-9146-1)
 
 MOOCs
-* Simulation Neuroscience, [WS](https://portal.bluebrain.epfl.ch/resources/online-learning/simulation-neuroscience/), Blue Brain Project, EPFL, 
+* Simulation Neuroscience, [GH](https://github.com/BlueBrain/MOOC-neurons-and-synapses-2017), [WS](https://portal.bluebrain.epfl.ch/resources/online-learning/simulation-neuroscience/), Blue Brain Project, EPFL, 
 
 Software
 * Neuro-M neuro morphology type db
