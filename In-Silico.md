@@ -92,9 +92,11 @@ Automated electrophysiology studies activation deactivation and inactivation kin
 
 The combination of different channels with different kinetics are the mechanism via which different neurons generate different membrane voltage profiles. 
 
-### Data & technology issues <todo: tidy up>
+### Data & technology issues 
 
-Indeed. The entire worlds data as one enormous federated distributed data lake. 
+<todo: tidy up this section>
+
+The entire worlds data as one enormous federated distributed data lake. Heterogenous data from domains of discourse from many disicplines and acquired via different protocols. Different protocols as, domain or dicipline or group or organisation or individual, rules of practice and communication that is process and methodology. With related issues of communication to overcome the intersubjectivity problem.
 
 Agree. This a systems of systems issue. And an environmental and developmental pathway issue too. So a whole life cycle issue. And related reproductive and evolutionary one. Within the wider context of genetics inheritance and autosomal DNA and y chromosome DNA and mitochondrial DNA. For an individual epigenetic changes and resultant phenotypic traits with environmental effects on gene expression.
 
