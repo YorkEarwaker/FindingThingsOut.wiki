@@ -235,9 +235,6 @@ Tools
 * Human Brain .info, [WS](https://www.thehumanbrain.info/), ** looks like an excellent tool, many different veiwpoints, some content restricted access, 
 * 
 
-Ontologies - taxonomies, controlled vocabularies, 
-* Neuroshapes, [GH](https://github.com/INCF/neuroshapes), [WS](http://neuroshapes.org/), INCF, 
-
 Parcellation schmemes - brain atlas, brain map
 * Desikan atlas, brain parcellation scheme, lacks anatomical structure detail of each parcell, 
 * Desikan Killiany atlas
@@ -246,7 +243,7 @@ Parcellation schmemes - brain atlas, brain map
 * Schaefer atlas
 * Yeo atlas
 
-Classification, data dictionaries, taxonomies, ontologies, 
+Classification, data dictionaries, taxonomies, ontologies, controlled vocabularies,
 * Alliance of Genome Resources, [WS](https://www.alliancegenome.org/), human comparative genomics
 * Global Biodata Coallition, [WS](https://globalbiodata.org/), 
 * Cell Taxonomies [WS](https://portal.brain-map.org/cell-types/classes), Allan Brain Map, Allan Institue, 
@@ -254,7 +251,7 @@ Classification, data dictionaries, taxonomies, ontologies,
 * SC FAIR org, [WS](https://sc-fair.org/),  Single-cell genomics
 * Cell Ontology CL, [GH](https://cell-ontology.github.io/), [WS](https://obofoundry.org/ontology/cl), OBOFoundry, 
 * Petilla terminology, nomencalture proposed for GABAgeric cortical interneurons, <todo: what came of this? still in use? >
-* ...
+* Neuroshapes, [GH](https://github.com/INCF/neuroshapes), [WS](http://neuroshapes.org/), INCF, 
 
 Systems Biology - nervous system 
 <todo: nervous system specific concerns, f/m sex specific concerns, species evolution brain structures networks cells molecules, individual development lifecycle,>
