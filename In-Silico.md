@@ -389,4 +389,7 @@ Anatomy - ion channels
 * Potential, membrane, WP, ion flow i/o neuron membrane, 
 * Potential, synaptic, WP, ion 
 
+Anatomy - protein
+* PDZ domain, postsynaptic density PSD protiens contain PDZ domains, 
+* 
 
