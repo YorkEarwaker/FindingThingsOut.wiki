@@ -235,6 +235,9 @@ Tools
 * Human Brain .info, [WS](https://www.thehumanbrain.info/), ** looks like an excellent tool, many different veiwpoints, some content restricted access, 
 * 
 
+Ontologies - taxonomies, controlled vocabularies, 
+* Neuroshapes, [GH](https://github.com/INCF/neuroshapes), [WS](http://neuroshapes.org/), INCF, 
+
 Parcellation schmemes - brain atlas, brain map
 * Desikan atlas, brain parcellation scheme, lacks anatomical structure detail of each parcell, 
 * Desikan Killiany atlas
