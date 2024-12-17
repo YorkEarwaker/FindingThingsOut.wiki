@@ -233,7 +233,7 @@ Tools
 * NeuroMorpho .org, [WS](https://neuromorpho.org/), 1000+ neuron types, centrally curated inventorys of digitally reconstructed neurons and glia 
 * Brain Maps .org, [WS](https://brainmaps.org/index.php), neuro imaging, several species, genes, connectivity, ...
 * Human Brain .info, [WS](https://www.thehumanbrain.info/), ** looks like an excellent tool, many different veiwpoints, some content restricted access, 
-* 
+* Nexus, [WS](https://bluebrainnexus.io/), neuroscience knowledge graph accelarator products, open source, roll your own, 
 
 Parcellation schmemes - brain atlas, brain map
 * Desikan atlas, brain parcellation scheme, lacks anatomical structure detail of each parcell, 
