@@ -391,5 +391,12 @@ Anatomy - ion channels
 
 Anatomy - protein
 * PDZ domain, postsynaptic density PSD protiens contain PDZ domains, 
-* 
+* PSD95 SAP90
+* neuroligin
+* NMDA receptor
+* AMPA receptor
+* CAMK
+* actin
+
+
 
