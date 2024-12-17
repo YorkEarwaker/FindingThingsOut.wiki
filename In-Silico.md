@@ -376,6 +376,10 @@ Anatomy - synapse
 * synapse, inhibitory, weaker frequency dependent depression, global network stability
 * synapse, pseudo linear
 
+In silico - synapse
+* tsodyks2_synapse, NEST [WS](https://nest-simulator.readthedocs.io/en/stable/auto_examples/evaluate_tsodyks2_synapse.html)
+* 
+
 Anatomy - ion channels
 * Channel, Chloride, [WP](https://en.wikipedia.org/wiki/Chloride_channel)
 * Channel, Ion Channel, [WP](https://en.wikipedia.org/wiki/Ion_channel)
